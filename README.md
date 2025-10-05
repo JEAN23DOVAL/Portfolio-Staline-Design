@@ -44,12 +44,17 @@ cd ton-repo
 # Ouvre index.html dans ton navigateur
 ```
 
-## 📧 Contact
+## 📧 Contact de Staline Design
 
 - WhatsApp : [Clique ici](https://wa.me/237677374175)
 - Gmail : nanfackstaline4@gmail.com
 - Facebook : [Lien Facebook](https://facebook.com/TON_PAGE_ICI)
 - Instagram : [Lien Instagram](https://instagram.com/@nanfackstaline)
+
+## 📧 Contact du Developpeur Mbosso Jean Doval
+
+- WhatsApp : [Clique ici](https://wa.me/23762091950)
+- Gmail : dovalmbosso@gmail.com
 
 ---
 
