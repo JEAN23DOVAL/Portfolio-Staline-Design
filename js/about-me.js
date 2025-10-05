@@ -41,3 +41,34 @@ setInterval(() => {
     currentSlide = (currentSlide + 1) % slides.length; // Passer au slide suivant
     showSlider(currentSlide); // Afficher le slide actuel
 }, 15000); // Changer de slide toutes les 4 secondes
+
+// Compteur animé pour la section stats
+function animateStats() {
+  const stats = document.querySelectorAll('.about-card .card-number');
+  stats.forEach(stat => {
+    const target = +stat.getAttribute('data-target');
+    let count = 0;
+    const increment = Math.ceil(target / 80);
+    function update() {
+      count += increment;
+      if (count < target) {
+        stat.textContent = count.toLocaleString();
+        requestAnimationFrame(update);
+      } else {
+        stat.textContent = target.toLocaleString();
+      }
+    }
+    update();
+  });
+}
+let statsAnimated = false;
+window.addEventListener('scroll', () => {
+  const statsSection = document.getElementById('about-me');
+  if (!statsAnimated && statsSection) {
+    const rect = statsSection.getBoundingClientRect();
+    if (rect.top < window.innerHeight - 100) {
+      animateStats();
+      statsAnimated = true;
+    }
+  }
+});

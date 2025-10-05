@@ -101,17 +101,22 @@ header, .nav-menu, .closeMenu, .openMenu, a {
   }
 
   .hero-text h1 {
-    font-size: clamp(0.6rem, 3.2vw, 1.5rem);
+    font-size: clamp(10px, 5.7vw, 1.5em);
   }
 
   .work-text {
-      font-size: clamp(0.6rem, 3.2vw, 1.5rem);
+    text-align: center;
+      font-size: 1em;
       gap: 0.3rem;
       margin-top: clamp(0.1rem, -0.2rem, -0.5rem);
   }
 
+  .makword {
+    display: none;
+  }
+
   .typing .text {
-      font-size: clamp(0.6rem, 3.2vw, 1.5rem);
+      font-size: clamp(10px, 5.7vw, 1.5em);
   }
 
   .typing .cursor {
@@ -119,7 +124,7 @@ header, .nav-menu, .closeMenu, .openMenu, a {
   }
 
   .subtitle {
-    font-size: clamp(10px, 3vw,16px);
+    font-size: 1.1em;
     margin-top: 22px;
     margin-bottom: 20px;
   }
@@ -140,6 +145,7 @@ header, .nav-menu, .closeMenu, .openMenu, a {
   }
 
   .back-image {
+    overflow: hidden;
     animation: shadowMove 4s infinite ease-in-out;
   }
 
@@ -200,7 +206,7 @@ header, .nav-menu, .closeMenu, .openMenu, a {
   }
 
   .work-text {
-    font-size: clamp(1.4rem, 3vw, 3.1rem);
+    font-size: 1em;
     gap: 0.3rem;
     margin-bottom: 0.7em;
   }
@@ -283,7 +289,7 @@ header, .nav-menu, .closeMenu, .openMenu, a {
   }
 
   .about-subtitle {
-    font-size: clamp(0.6rem, 3.2vw, 1.5rem);
+    font-size: clamp(10px, 5.7vw, 1.5em);
     margin-top: 2px;
   }
 
@@ -302,12 +308,13 @@ header, .nav-menu, .closeMenu, .openMenu, a {
 
   .about-card .card {
     display: flex;
-    height: clamp(90px, 19.5vw, 150px);
-    width: clamp(150px, 38.8vw, 300px);
+    width: 70vw;
+    max-width: 300px;
+    height: 200px;
   }
 
   .about-text {
-    font-size: clamp(10px, 3vw,16px);
+    font-size: 1em;
   }
 
   .subtitle-word {
@@ -393,7 +400,8 @@ header, .nav-menu, .closeMenu, .openMenu, a {
   }
 
   .services .desciption-services {
-    font-size: clamp(0.6em, 2.6vw, 1.5em);
+    text-align: normal;
+    font-size: 1em;
   }
 
   .services .link-center {
@@ -414,7 +422,8 @@ header, .nav-menu, .closeMenu, .openMenu, a {
     padding: 0;
     gap: 0.5rem;
     height: 210px;
-    width: clamp(150px, 38.8vw, 300px);
+    width: 80vw;
+    max-width: 360px;
   }
 
   .services .line-services {
@@ -556,9 +565,10 @@ header, .nav-menu, .closeMenu, .openMenu, a {
   }
 
   .contact-socials {
-    width: 60vw;
+    width: 95vw;
     gap: 15px;
     min-width: 230px;
+    max-width: 400px;
   }
 
   .social-card {
@@ -573,7 +583,7 @@ header, .nav-menu, .closeMenu, .openMenu, a {
   }
 
   .contact-whatsapp {
-    width: 50vw;
+    width: 95vw;
     min-width: 230px;
     max-width: 420px;
   }
@@ -585,7 +595,7 @@ header, .nav-menu, .closeMenu, .openMenu, a {
   }
 
   .client-messages {
-    width: clamp(230px, 50vw, 350px);
+    width: clamp(230px, 95vw, 450px);
   }
 }
 

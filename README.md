@@ -1,10 +1,10 @@
 # Portfolio Staline Design
 
-Bienvenue sur le portfolio de Staline Design, graphiste créative et technicienne informatique à Douala, Cameroun.
+Bienvenue sur le portfolio de Staline Design, graphiste créative et technicienne informatique au Cameroun.
 
 ## 🚀 Démo en ligne
 
-[Voir le site en ligne sur Netlify](https://ton-nom-de-site.netlify.app)
+[Voir le site en ligne sur Netlify](https://stalinedesign.netlify.app/)
 
 ## ✨ Fonctionnalités
 
@@ -26,22 +26,6 @@ index.html      # Page principale
 mentions-legales.html # Mentions légales
 sitemap.xml     # Sitemap pour le SEO
 robots.txt      # Robots.txt pour les moteurs de recherche
-```
-
-## 🚩 Déploiement sur Netlify
-
-1. **Créer un dépôt Git (GitHub, GitLab ou Bitbucket)**
-2. **Pousser le code sur le dépôt**
-3. **Aller sur [Netlify](https://www.netlify.com/)**
-4. **Connecter le dépôt et déployer**
-5. **(Optionnel) Ajouter un nom de domaine personnalisé**
-
-## 🛠️ Installation locale
-
-```bash
-git clone https://github.com/ton-utilisateur/ton-repo.git
-cd ton-repo
-# Ouvre index.html dans ton navigateur
 ```
 
 ## 📧 Contact de Staline Design

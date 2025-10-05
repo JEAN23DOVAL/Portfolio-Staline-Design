@@ -4,20 +4,11 @@ const images = [
     "assets/images/projets-img/projet4.jpg",
     "assets/images/projets-img/projet5.png",
     "assets/images/projets-img/projet6.png",
-    "assets/images/projets-img/projet7.png",
     "assets/images/projets-img/projet8.png",
-    "assets/images/projets-img/projet9.png",
-    "assets/images/projets-img/projet10.jpg",
     "assets/images/projets-img/projet11.png",
-    "assets/images/projets-img/projet12.png",
     "assets/images/projets-img/projet13.png",
-    "assets/images/projets-img/projet14.png",
-    "assets/images/projets-img/projet15.png",
     "assets/images/projets-img/projet17.png",
     "assets/images/projets-img/projet18.png",
-    "assets/images/projets-img/projet21.png",
-    "assets/images/projets-img/projet23.jpg",
-    "assets/images/projets-img/projet24.png"
 ];
 
 /* combien d'items visibles de chaque côté (ici 3 gauche + 3 droite) */
