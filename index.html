@@ -21,19 +21,11 @@
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
 
     <!-- Ajoutons le logo dans l'onglet du navigateur -->
-    <link rel="icon" href="assets/logos/LOGO-STALINE4.png" type="image/png">
+    <link rel="icon" href="assets/logos/LOGO-STALINE4.webp" type="image/webp">
     <link href="https://fonts.googleapis.com/css2?family=Emilys+Candy&display=swap" rel="stylesheet">
 
     <!-- Fichiers CSS -->
-    <link rel="stylesheet" href="css/header.css">
-    <link rel="stylesheet" href="css/hero.css">
-    <link rel="stylesheet" href="css/partner.css">
-    <link rel="stylesheet" href="css/about-me.css">
-    <link rel="stylesheet" href="css/services.css">
-    <link rel="stylesheet" href="css/last-projets.css">
-    <link rel="stylesheet" href="css/contact.css">
-    <link rel="stylesheet" href="css/footer.css">
-    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/styles.css">
 
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
 </head>
@@ -42,9 +34,12 @@
 
     <header data-aos="fade-up">
 
-      <nav class="navbar" role="navigation" aria-label="Navigation principale" data-aos="fade-right">
+      <nav class="navbar" role="navigation" aria-label="Navigation principale" data-aos="fade-up">
         <a href="index.html" class="navbar-brand">
-          <img src="assets/logos/LOGO-STALINE4.png" alt="Logo de Staline" class="logo">
+          <picture>
+            <source srcset="assets/logos/LOGO-STALINE4.webp" type="image/webp">
+            <img src="assets/logos/LOGO-STALINE4.png" alt="Logo de Staline" class="logo" loading="lazy">
+          </picture>
           <span class="brand-name">Staline Design</span>
         </a>
 
@@ -69,7 +64,7 @@
           <div class="hero-container">
       
               <!-- Texte principal -->
-              <div class="hero-text" data-aos="fade-right">
+              <div class="hero-text" data-aos="fade-up">
                   <p class="name">IRICE STALINE</p>
                   <h1>
                       SALUT ! JE SUIS <span class="highlight">STALINE</span>
@@ -87,21 +82,39 @@
                   
                   <!-- Bouton d’action (CTA) -->
                   
-                  <div class="media-cta" data-aos="fade-right">
+                  <div class="media-cta" data-aos="fade-up">
                       <a href="#contact" class="btn-primary">Enter en contact →</a>
 
                       <div class="social">
-                          <a href="#"><img src="assets/logos/whats.jpg" alt="Whatsapp"></a>
-                          <a href="#"><img src="assets/logos/facb.jpg" alt="Facebook"></a>
-                          <a href="#"><img src="assets/logos/inst.jpg" alt="Instagram"></a>
+                          <a href="#">
+                            <picture>
+                              <source srcset="assets/logos/whats.webp" type="image/webp">
+                              <img src="assets/logos/whats.jpg" alt="Whatsapp">
+                            </picture>
+                          </a>
+                          <a href="#">
+                            <picture>
+                              <source srcset="assets/logos/facb.webp" type="image/webp">
+                              <img src="assets/logos/facb.jpg" alt="Facebook">
+                            </picture>
+                          </a>
+                          <a href="#">
+                            <picture>
+                              <source srcset="assets/logos/inst.webp" type="image/webp">
+                              <img src="assets/logos/inst.jpg" alt="Instagram">
+                            </picture>
+                          </a>
                       </div>
                   </div>
               </div>
 
               <!-- Image illustrative -->
-              <div class="hero-image" data-aos="fade-left">
+              <div class="hero-image" data-aos="fade-up">
                   <div class="back-image">
-                    <img src="assets/images/staline.png" alt="Illustration de design graphique">
+                    <picture>
+                      <source srcset="assets/images/staline.webp" type="image/webp">
+                      <img src="assets/images/staline.png" alt="Illustration de design graphique">
+                    </picture>
                   </div>
               </div>
 
@@ -109,23 +122,65 @@
       </section>
 
       <section id="partner" class="partner" data-aos="fade-up">
-          <div class="partner-track" data-aos="fade-left">
-              <img src="assets/images/partner-img/partner1.png" alt="Logo Adobe Photoshop, logiciel de retouche photo professionnel" loading="lazy">
-              <img src="assets/images/partner-img/partner8.png" alt="Logo Cisco, solutions réseau et sécurité informatique" loading="lazy">
-              <img src="assets/images/partner-img/partner6.png" alt="Logo Microsoft Word, traitement de texte" loading="lazy">
-              <img src="assets/images/partner-img/partner14.png" alt="Logo Microsoft PowerPoint, création de présentations" loading="lazy">
-              <img src="assets/images/partner-img/partner7.png" alt="Logo Microsoft Excel, tableur et analyse de données" loading="lazy">
-              <img src="assets/images/partner-img/partner3.png" alt="Logo Adobe Illustrator, illustration vectorielle" loading="lazy">
-              <img src="assets/images/partner-img/partner10.png" alt="Logo Adobe InDesign, mise en page professionnelle" loading="lazy">
+          <div class="partner-track" data-aos="zoom-in">
+              <picture>
+                <source srcset="assets/images/partner-img/partner1.webp" type="image/webp">
+                <img src="assets/images/partner-img/partner1.png" alt="Logo Adobe Photoshop, logiciel de retouche photo professionnel" loading="lazy">
+              </picture>
+              <picture>
+                <source srcset="assets/images/partner-img/partner8.webp" type="image/webp">
+                <img src="assets/images/partner-img/partner8.png" alt="Logo Cisco, solutions réseau et sécurité informatique" loading="lazy">
+              </picture>
+              <picture>
+                <source srcset="assets/images/partner-img/partner6.webp" type="image/webp">
+                <img src="assets/images/partner-img/partner6.png" alt="Logo Microsoft Word, traitement de texte" loading="lazy">
+              </picture>
+              <picture>
+                <source srcset="assets/images/partner-img/partner14.webp" type="image/webp">
+                <img src="assets/images/partner-img/partner14.png" alt="Logo Microsoft PowerPoint, création de présentations" loading="lazy">
+              </picture>
+              <picture>
+                <source srcset="assets/images/partner-img/partner7.webp" type="image/webp">
+                <img src="assets/images/partner-img/partner7.png" alt="Logo Microsoft Excel, tableur et analyse de données" loading="lazy">
+              </picture>
+              <picture>
+                <source srcset="assets/images/partner-img/partner3.webp" type="image/webp">
+                <img src="assets/images/partner-img/partner3.png" alt="Logo Adobe Illustrator, illustration vectorielle" loading="lazy">
+              </picture>
+              <picture>
+                <source srcset="assets/images/partner-img/partner10.webp" type="image/webp">
+                <img src="assets/images/partner-img/partner10.png" alt="Logo Adobe InDesign, mise en page professionnelle" loading="lazy">
+              </picture>
 
               <!-- Duplication pour effet infini -->
-              <img src="assets/images/partner-img/partner1.png" alt="Logo Adobe Photoshop, logiciel de retouche photo professionnel" loading="lazy">
-              <img src="assets/images/partner-img/partner8.png" alt="Logo Cisco, solutions réseau et sécurité informatique" loading="lazy">
-              <img src="assets/images/partner-img/partner6.png" alt="Logo Microsoft Word, traitement de texte" loading="lazy">
-              <img src="assets/images/partner-img/partner14.png" alt="Logo Microsoft PowerPoint, création de présentations" loading="lazy">
-              <img src="assets/images/partner-img/partner7.png" alt="Logo Microsoft Excel, tableur et analyse de données" loading="lazy">
-              <img src="assets/images/partner-img/partner3.png" alt="Logo Adobe Illustrator, illustration vectorielle" loading="lazy">
-              <img src="assets/images/partner-img/partner10.png" alt="Logo Adobe InDesign, mise en page professionnelle" loading="lazy">
+              <picture>
+                <source srcset="assets/images/partner-img/partner1.webp" type="image/webp">
+                <img src="assets/images/partner-img/partner1.png" alt="Logo Adobe Photoshop, logiciel de retouche photo professionnel" loading="lazy">
+              </picture>
+              <picture>
+                <source srcset="assets/images/partner-img/partner8.webp" type="image/webp">
+                <img src="assets/images/partner-img/partner8.png" alt="Logo Cisco, solutions réseau et sécurité informatique" loading="lazy">
+              </picture>
+              <picture>
+                <source srcset="assets/images/partner-img/partner6.webp" type="image/webp">
+                <img src="assets/images/partner-img/partner6.png" alt="Logo Microsoft Word, traitement de texte" loading="lazy">
+              </picture>
+              <picture>
+                <source srcset="assets/images/partner-img/partner14.webp" type="image/webp">
+                <img src="assets/images/partner-img/partner14.png" alt="Logo Microsoft PowerPoint, création de présentations" loading="lazy">
+              </picture>
+              <picture>
+                <source srcset="assets/images/partner-img/partner7.webp" type="image/webp">
+                <img src="assets/images/partner-img/partner7.png" alt="Logo Microsoft Excel, tableur et analyse de données" loading="lazy">
+              </picture>
+              <picture>
+                <source srcset="assets/images/partner-img/partner3.webp" type="image/webp">
+                <img src="assets/images/partner-img/partner3.png" alt="Logo Adobe Illustrator, illustration vectorielle" loading="lazy">
+              </picture>
+              <picture>
+                <source srcset="assets/images/partner-img/partner10.webp" type="image/webp">
+                <img src="assets/images/partner-img/partner10.png" alt="Logo Adobe InDesign, mise en page professionnelle" loading="lazy">
+              </picture>
           </div>
       </section>
 
@@ -133,10 +188,13 @@
 
       <section id="about-me" class="about-me" data-aos="fade-up">
           <div class="slider-about" data-aos="zoom-in">
+            <picture>
+              <source srcset="assets/images/about-img/IMG-20231201-WA0014_2-removebg-preview.webp" type="image/webp">
               <img src="assets/images/about-img/IMG-20231201-WA0014_2-removebg-preview.png" alt="À propos Staline" class="about-image" loading="lazy">
+            </picture>
           </div>
 
-          <div class="text-about" data-aos="fade-left">
+          <div class="text-about" data-aos="fade-up">
               <p class="about-tittle">À propos de nous</p>
               <h2 class="about-subtitle">
                   
@@ -169,7 +227,7 @@
 
       <!-- Sections pour la présentation des services. -->
       <section id="services" class="services" data-aos="fade-up">
-          <div class="text-services" data-aos="fade-right">
+          <div class="text-services" data-aos="fade-up">
               <p class="services-title">Nos services</p>
               <h2 class="subtititle-services">Que faissons-nous ?</h2>
               <hr class="line-services">
@@ -184,7 +242,7 @@
               </div>
           </div>
 
-          <div class="card-services" data-aos="fade-left">
+          <div class="card-services" data-aos="fade-up">
             <div class="card service-design">
               <span class="service-icon material-symbols-outlined">brush</span>
               <h3 class="card-number">Design Graphique</h3>
@@ -210,7 +268,7 @@
 
       <!-- section projets  -->
           <section id="last-projets" class="last-projets" data-aos="fade-up">
-              <div class="text-projets" data-aos="fade-right">
+              <div class="text-projets" data-aos="fade-up">
                   <p class="projets-title">MON TRAVAIL</p>
                   <h2 class="subtitle-projets">PROJETS RÉCENTS</h2>
               </div>
@@ -242,10 +300,13 @@
           
           <!-- Carte WhatsApp -->
           
-          <div class="contact-whatsapp">
+          <div class="contact-whatsapp" data-aos="fade-up">
             <div class="whatsapp-card whatsapp">
               <div class="whatsapp-avatar">
-                <img src="assets/images/staline.jpg" alt="Profil WhatsApp" loading="lazy" />
+                <picture>
+                  <source srcset="assets/images/staline-1.webp" type="image/webp">
+                  <img src="assets/images/staline-1.jpg" alt="Profil WhatsApp" loading="lazy" />
+                </picture>
               </div>
               <div class="whatsapp-content">
                 <h3 class="whatsapp-name">Staline Design</h3>
@@ -265,19 +326,28 @@
 
           <!-- Cartes réseaux sociaux -->
           
-          <div class="contact-socials">
+          <div class="contact-socials" data-aos="fade-up">
             <div class="social-card gmail">
-              <img src="assets/logos/gmail.jfif" alt="Gmail" loading="lazy" />
+              <picture>
+                <source srcset="assets/logos/gmail.webp" type="image/webp">
+                <img src="assets/logos/gmail.jfif" alt="Gmail" loading="lazy" />
+              </picture>
               <span class="social-title">Gmail</span>
               <span class="social-message">Écrivez-nous via Gmail</span>
             </div>
             <div class="social-card facebook">
-              <img src="assets/logos/facb.jpg" alt="Facebook" loading="lazy" />
+              <picture>
+                <source srcset="assets/logos/facb.webp" type="image/webp">
+                <img src="assets/logos/facb.jpg" alt="Facebook" loading="lazy" />
+              </picture>
               <span class="social-title">Facebook</span>
               <span class="social-message">Écrivez-nous via Facebook</span>
             </div>
             <div class="social-card instagram">
-              <img src="assets/logos/inst.jpg" alt="Instagram" loading="lazy" />
+              <picture>
+                <source srcset="assets/logos/inst.webp" type="image/webp">
+                <img src="assets/logos/inst.jpg" alt="Instagram" loading="lazy" />
+              </picture>
               <span class="social-title">Instagram</span>
               <span class="social-message">Écrivez-nous via Instagram</span>
             </div>
@@ -285,7 +355,7 @@
 
           <!-- Colonne messages clients -->
           
-          <div class="client-messages">
+          <div class="client-messages" data-aos="fade-up">
             <div class="messages-track">
               <div class="client-message">Super service, très réactif !</div>
               <div class="client-message">Design moderne et professionnel.</div>
@@ -339,11 +409,7 @@
 
     </main>
     <!-- Lien vers les scripts  -->
-    <script src="js/hero.js"></script>
-    <script src="js/about-me.js"></script>
-    <script src="js/last-projets.js"></script>
-    <script src="js/contact.js"></script>
-    <script src="js/footer.js"></script>
+    <script src="js/scripts.js"></script>
     <script src="js/responsive.js"></script>
 
     <!-- Pour les annimations de scroll -->
