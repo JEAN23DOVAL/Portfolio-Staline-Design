@@ -1,0 +1,102 @@
+@import url('./variables.css');
+@import url('./reset.css');
+@import url('./global.css');
+
+header {
+    position: fixed; /* Pour déttacher du flux de ma page */
+    top: 15px; /* Pour l'espacement en haut de la page */
+    width: 100vw;
+    z-index: 1000; /* Pour être au dessus des autres éléments */
+    padding: var(--spacing-small) var(--spacing-medium);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+} 
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    font-family: var(--font-logoName);
+    font-size: var(--spacing-large);
+    gap: 0.3rem;
+}
+
+.logo {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+}
+
+.openMenu, .closeMenu {
+    display: none;
+    font-size: 2em;
+    cursor: pointer;
+    color: var(--text-color);
+    -webkit-user-select: none;
+    user-select: none;
+    transition: color 0.2s;
+}
+
+.openMenu:hover, .closeMenu:hover {
+    color: var(--secondary-color);
+}
+
+.nav-menu li:last-child {
+    margin-left: 0;
+}
+
+.nav-menu {
+    display: flex;
+    list-style-type: none;
+    gap: 2.5rem;
+    transition: all 0.3s;
+    align-items: center;
+}
+
+.nav-menu a {
+    position: relative;
+    padding: 4px 0;
+}
+
+/* ligne du bas : se dessine de gauche -> droite */
+.nav-menu a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0%;
+    height: 2px;
+    background: var(--primary-color);
+    transition: width 320ms cubic-bezier(.2,.9,.2,1);
+    transform-origin: left center;
+}
+
+/* ligne du haut : se dessine de droite -> gauche */
+.nav-menu a::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: -2px;
+    width: 0%;
+    height: 2px;
+    background-color: var(--primary-color);
+    transition: width 0.3s;
+}
+
+ /* L'animation se déclenche sur le hover du lien */
+.nav-menu a:hover::after {
+    width: 100%;
+}
+
+.nav-menu a:hover::before {
+    width: 100%;
+}
+
+/* option : petit délai sur la ligne du haut pour l'effet en cascade */
+.nav-menu a::before{ 
+    transition-delay: 70ms; 
+}

@@ -1,0 +1,115 @@
+@import url('./variables.css');
+@import url('./reset.css');
+@import url('./global.css');
+
+.about-me {
+    display: flex;
+    height: 100vh;
+    justify-content: center;  
+    align-items: center;
+    gap: 3rem;
+    box-shadow: 5px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.about-me .slider-about {
+    height: 450px;
+    width: 400px;
+    margin-top: 150px;
+    border-radius: 20px;
+    position: relative;
+    background-blend-mode: overlay;
+
+    /* Pour centrer les images/textes */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; /* pour éviter que les images dépassent */
+}
+
+.about-me .slider-about img {
+    width: 100%;
+    height: auto;
+}
+
+.text-about {
+    width: 520px;
+    margin-top: 150px;
+}
+
+.about-card {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 30px;
+}
+
+.about-card .card {
+    display: flex;
+    height: 90px;
+    width: 140px;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 12px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-card .card p {
+    margin-top: -8px;
+}
+
+.about-me .slider-about,
+.about-card .card {
+    background: linear-gradient(135deg, #141E30, #35577D);
+    background-blend-mode: overlay;
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.35),
+        0 4px 8px rgba(0, 0, 0, 0.2),
+        0 -1px 3px rgba(255, 255, 255, 0.05);
+}
+
+.about-link {
+    background-color: var(--primary-color);
+    border-radius: 50px;
+    text-align: center;
+    cursor: pointer;
+    padding: 10px;
+    border: none;
+    font-weight: bold;
+}
+
+.about-link:hover {
+    color: var(--secondary-color);
+}
+
+.about-tittle {
+    background: linear-gradient(135deg, #141E30, #35577D);
+    border-radius: 3px;
+    width: 17%;
+    font-size: 10px;
+    text-align: center;
+    margin-bottom: -2px;
+}
+
+.about-text {
+    margin: 20px 0px;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+.subtitle-word {
+    color: var(--primary-color);
+    margin-top: -12px;
+    display: block;
+}
+
+.about-image,
+.about-subtitle,
+.subtitle-word,
+.about-text {
+    transition: opacity 0.5s ease;
+}

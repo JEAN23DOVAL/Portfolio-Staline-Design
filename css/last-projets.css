@@ -1,0 +1,115 @@
+@import url('./variables.css');
+@import url('./reset.css');
+@import url('./global.css');
+
+
+/* ====== conteneur général ====== */
+.last-projets {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    padding: 20px 70px;
+}
+
+/* ====== rail du carousel ====== */
+.projets-carousel {
+    /* width: 90%; */
+    max-width: 1200px;
+}
+
+/* zone qui contient les éléments; position relative pour placer les slides en absolute */
+.projets-images {
+    position: relative;          /* enfant absolute se positionnent par rapport à ce conteneur */
+    height: 500px;               /* hauteur fixe du carousel */
+    margin: 20px 0;
+    overflow: visible;           /* on veut voir les voisins hors du centre */
+    display: block;
+}
+
+/* ====== style commun pour chaque "carte" image ====== */
+/* position absolute : on positionne chaque item via JS (left/top + transform) */
+.projets-item {
+    position: absolute;
+    top: 50%;                    /* centre vertical */
+    left: 40%;                   /* origine horizontale au centre */
+    width: 320px;                /* taille par défaut des vignettes */
+    height: 420px;
+    transform-origin: center center;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 600ms cubic-bezier(.2,.8,.2,1),
+                opacity 600ms cubic-bezier(.2,.8,.2,1),
+                box-shadow 400ms ease;
+    cursor: pointer;
+    will-change: transform, opacity;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.35);
+    background: #111;            /* fallback si image non chargée */
+}
+
+/* image à l'intérieur : remplissage complet, garde les proportions via object-fit */
+.projets-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    vertical-align: middle;
+}
+
+/* ====== état central (mis sur l'élément center) ====== */
+.projets-item.center {
+    z-index: 1000;                 /* toujours au-dessus */
+    box-shadow: 0 18px 50px rgba(0,0,0,0.7);
+    transform: translateX(0) translateY(-50%) scale(1.18); /* JS écrasera transform mais on a fallback */
+}
+
+/* ====== styles pour éléments sur les côtés (classe 'side' ajoutée par JS) ====== */
+.projets-item.side { 
+    z-index: 80;
+    opacity: 0.95;
+}
+
+/* les éléments plus éloignés auront moins d'opacité (on ajuste depuis JS aussi) */
+.projets-item.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* ====== contrôles ====== */
+.projets-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 14px;
+}
+
+.projets-buttons button {
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: none;
+    background: var(--primary-color);
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    transition: transform 160ms ease, background 180ms ease;
+}
+
+.projets-buttons button:hover { transform: translateY(-3px); }
+.projets-buttons .pause { background: #444; }
+
+.last-projets .text-projets .projets-title {
+    background: linear-gradient(135deg, #141E30, #35577D);
+    border-radius: 3px;
+    width: 6%;
+    font-size: 10px;
+    text-align: center;
+}
+
+.last-projets .text-projets .subtitle-projets{
+    margin-top: -5px;
+    margin-bottom: 15px;
+}
+
+.last-projets .text-projets {
+    margin-left: 75px;
+}

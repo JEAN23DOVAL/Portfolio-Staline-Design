@@ -1,0 +1,113 @@
+/* Footer Styles */
+@import url('./variables.css');
+@import url('./reset.css');
+@import url('./global.css');
+
+.footer-simple {
+  width: 100%;
+  background: #181820;
+  color: #fff;
+  padding: 18px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1em;
+  position: relative;
+  z-index: 10;
+}
+.footer-content {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  position: relative;
+}
+.footer-copy, .footer-author {
+  cursor: pointer;
+  color: var(--primary-color);
+  position: relative;
+  transition: color 0.2s;
+}
+.footer-copy:hover, .footer-author:hover {
+  color: var(--secondary-color);
+}
+.footer-popup {
+  display: none;
+  position: absolute;
+  bottom: 38px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #222;
+  color: #fff;
+  padding: 22px 28px 18px 28px;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.18);
+  min-width: 260px;
+  max-width: 350px;
+  text-align: center;
+  z-index: 100;
+}
+.footer-popup-title {
+  font-weight: bold;
+  font-size: 0.85em;
+  margin-bottom: 6px;
+  display: block;
+  text-decoration: underline;
+}
+.footer-popup-desc {
+  font-size: 0.70em;
+  margin-bottom: 12px;
+  display: block;
+}
+.footer-whatsapp-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+}
+.footer-whatsapp-input {
+  min-height: 48px;
+  border-radius: 8px;
+  border: 1px solid #128C7E;
+  padding: 8px;
+  font-size: 1em;
+  resize: vertical;
+  background: #fff;
+  color: #128C7E;
+}
+.footer-whatsapp-btn {
+  background: #25D366;
+  color: #fff;
+  border-radius: 50px;
+  padding: 10px 0;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+  width: 100%;
+}
+.footer-whatsapp-btn:hover {
+  background: #128C7E;
+}
+.footer-popup-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  background: red;
+  border: none;
+  color: #fff;
+  font-size: 1em;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 101;
+  padding: 0;
+  line-height: 1;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.18s;
+}
+.footer-popup-close:hover {
+  color: var(--primary-color);
+}
