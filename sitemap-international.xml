@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:geo="http://www.google.com/geo/schemas/sitemap/1.0">
+
+  <!-- WEST AFRICA EXPANSION -->
+  
+  <!-- LAGOS, NIGERIA - Priority 0.70 - Biggest Market in West Africa -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?region=lagos-nigeria</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.70</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+      <![CDATA[
+        <kml xmlns="http://www.opengis.net/kml/2.2">
+          <Document>
+            <Placemark>
+              <name>Lagos, Nigeria</name>
+              <Point>
+                <coordinates>3.1390,6.5244</coordinates>
+              </Point>
+            </Placemark>
+          </Document>
+        </kml>
+      ]]>
+    </geo:geo>
+  </url>
+
+  <!-- ACCRA, GHANA - Priority 0.65 - Tech Hub West Africa -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?region=accra-ghana</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+      <![CDATA[
+        <kml xmlns="http://www.opengis.net/kml/2.2">
+          <Document>
+            <Placemark>
+              <name>Accra, Ghana</name>
+              <Point>
+                <coordinates>-0.2100,5.5527</coordinates>
+              </Point>
+            </Placemark>
+          </Document>
+        </kml>
+      ]]>
+    </geo:geo>
+  </url>
+
+  <!-- ABIDJAN, CÔTE D'IVOIRE - Priority 0.65 - Commerce Hub -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?region=abidjan-cote-divoire</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+      <![CDATA[
+        <kml xmlns="http://www.opengis.net/kml/2.2">
+          <Document>
+            <Placemark>
+              <name>Abidjan, Côte d'Ivoire</name>
+              <Point>
+                <coordinates>-4.0326,5.3364</coordinates>
+              </Point>
+            </Placemark>
+          </Document>
+        </kml>
+      ]]>
+    </geo:geo>
+  </url>
+
+  <!-- DAKAR, SENEGAL - Priority 0.60 - Regional Center -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?region=dakar-senegal</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.60</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+      <![CDATA[
+        <kml xmlns="http://www.opengis.net/kml/2.2">
+          <Document>
+            <Placemark>
+              <name>Dakar, Senegal</name>
+              <Point>
+                <coordinates>-17.5407,14.7167</coordinates>
+              </Point>
+            </Placemark>
+          </Document>
+        </kml>
+      ]]>
+    </geo:geo>
+  </url>
+
+  <!-- FRANCOPHONE DIASPORA -->
+
+  <!-- PARIS, FRANCE - Priority 0.60 - Largest Diaspora -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?region=paris-france</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.60</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+      <![CDATA[
+        <kml xmlns="http://www.opengis.net/kml/2.2">
+          <Document>
+            <Placemark>
+              <name>Paris, France</name>
+              <Point>
+                <coordinates>2.3522,48.8566</coordinates>
+              </Point>
+            </Placemark>
+          </Document>
+        </kml>
+      ]]>
+    </geo:geo>
+  </url>
+
+  <!-- BRUSSELS, BELGIUM - Priority 0.50 - Secondary Diaspora -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?region=brussels-belgium</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.50</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+      <![CDATA[
+        <kml xmlns="http://www.opengis.net/kml/2.2">
+          <Document>
+            <Placemark>
+              <name>Brussels, Belgium</name>
+              <Point>
+                <coordinates>4.3517,50.8503</coordinates>
+              </Point>
+            </Placemark>
+          </Document>
+        </kml>
+      ]]>
+    </geo:geo>
+  </url>
+
+  <!-- GENEVA, SWITZERLAND - Priority 0.50 - Diplomatic Hub -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?region=geneva-switzerland</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.50</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+      <![CDATA[
+        <kml xmlns="http://www.opengis.net/kml/2.2">
+          <Document>
+            <Placemark>
+              <name>Geneva, Switzerland</name>
+              <Point>
+                <coordinates>6.1432,46.2044</coordinates>
+              </Point>
+            </Placemark>
+          </Document>
+        </kml>
+      ]]>
+    </geo:geo>
+  </url>
+
+  <!-- INTERNATIONAL ENGLISH-SPEAKING -->
+
+  <!-- TORONTO, CANADA - Priority 0.55 - North American Hub -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?region=toronto-canada</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.55</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+      <![CDATA[
+        <kml xmlns="http://www.opengis.net/kml/2.2">
+          <Document>
+            <Placemark>
+              <name>Toronto, Canada</name>
+              <Point>
+                <coordinates>-79.3957,43.6629</coordinates>
+              </Point>
+            </Placemark>
+          </Document>
+        </kml>
+      ]]>
+    </geo:geo>
+  </url>
+
+  <!-- NEW YORK, USA - Priority 0.55 - Global Market -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?region=newyork-usa</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.55</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+      <![CDATA[
+        <kml xmlns="http://www.opengis.net/kml/2.2">
+          <Document>
+            <Placemark>
+              <name>New York, USA</name>
+              <Point>
+                <coordinates>-74.0060,40.7128</coordinates>
+              </Point>
+            </Placemark>
+          </Document>
+        </kml>
+      ]]>
+    </geo:geo>
+  </url>
+
+  <!-- LONDON, UK - Priority 0.55 - English-speaking Hub -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?region=london-uk</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.55</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+      <![CDATA[
+        <kml xmlns="http://www.opengis.net/kml/2.2">
+          <Document>
+            <Placemark>
+              <name>London, UK</name>
+              <Point>
+                <coordinates>-0.1276,51.5074</coordinates>
+              </Point>
+            </Placemark>
+          </Document>
+        </kml>
+      ]]>
+    </geo:geo>
+  </url>
+
+</urlset>

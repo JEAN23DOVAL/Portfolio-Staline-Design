@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Homepage Images -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/</loc>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/hero-design.jpg</image:loc>
+      <image:title>Staline Design - Graphic Design & IT Solutions</image:title>
+      <image:caption>Professional design and IT services portfolio</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/hero-it.jpg</image:loc>
+      <image:title>IT Support & Computer Services</image:title>
+      <image:caption>Professional IT support and maintenance services</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/logos/logo.png</image:loc>
+      <image:title>Staline Design Logo</image:title>
+      <image:caption>Professional logo design</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Portfolio Section Images -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/#portfolio</loc>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/projets-img/project-1.jpg</image:loc>
+      <image:title>Logo Design Project - Restaurant Branding</image:title>
+      <image:caption>Professional logo and branding for restaurant chain</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/projets-img/project-2.jpg</image:loc>
+      <image:title>Flyer Design - Marketing Campaign</image:title>
+      <image:caption>Eye-catching flyer design for promotional campaign</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/projets-img/project-3.jpg</image:loc>
+      <image:title>Brand Identity Package</image:title>
+      <image:caption>Complete branding package with logo, business cards and guidelines</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/projets-img/project-4.jpg</image:loc>
+      <image:title>Social Media Graphics Design</image:title>
+      <image:caption>Professional social media graphics for Instagram and Facebook</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/projets-img/project-5.jpg</image:loc>
+      <image:title>Web Design & UI/UX</image:title>
+      <image:caption>Modern web design with responsive UI/UX</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/projets-img/project-6.jpg</image:loc>
+      <image:title>Print Materials Design</image:title>
+      <image:caption>Professional print materials including brochures and catalogs</image:caption>
+    </image:image>
+  </url>
+
+  <!-- About Section Images -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/#about</loc>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/about-img/staline-photo.jpg</image:loc>
+      <image:title>Staline Nanfack - Graphic Designer & IT Expert</image:title>
+      <image:caption>Professional portrait of Staline Nanfack</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/about-img/workspace.jpg</image:loc>
+      <image:title>Professional Design Workspace</image:title>
+      <image:caption>Modern design studio with professional equipment</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/about-img/team.jpg</image:loc>
+      <image:title>Design & IT Team</image:title>
+      <image:caption>Professional design and IT support team</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Services Section Images -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/#services</loc>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/service-logo-design.svg</image:loc>
+      <image:title>Logo Design Service</image:title>
+      <image:caption>Professional logo design service icon</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/service-branding.svg</image:loc>
+      <image:title>Brand Identity Service</image:title>
+      <image:caption>Complete branding and identity design service</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/service-it-support.svg</image:loc>
+      <image:title>IT Support Service</image:title>
+      <image:caption>Professional IT support and computer maintenance</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/service-web-design.svg</image:loc>
+      <image:title>Web Design Service</image:title>
+      <image:caption>Modern web design and development service</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Gallery Section Images -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/#gallery</loc>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/gallery-1.jpg</image:loc>
+      <image:title>Gallery Work 1 - Creative Design</image:title>
+      <image:caption>Creative design showcase</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/gallery-2.jpg</image:loc>
+      <image:title>Gallery Work 2 - Brand Identity</image:title>
+      <image:caption>Brand identity design showcase</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/gallery-3.jpg</image:loc>
+      <image:title>Gallery Work 3 - Marketing Materials</image:title>
+      <image:caption>Marketing materials design showcase</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/gallery-4.jpg</image:loc>
+      <image:title>Gallery Work 4 - Social Media Design</image:title>
+      <image:caption>Social media design showcase</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/gallery-5.jpg</image:loc>
+      <image:title>Gallery Work 5 - Print Design</image:title>
+      <image:caption>Print design showcase</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/gallery-6.jpg</image:loc>
+      <image:title>Gallery Work 6 - Web Design</image:title>
+      <image:caption>Web design showcase</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/gallery-7.jpg</image:loc>
+      <image:title>Gallery Work 7 - IT Projects</image:title>
+      <image:caption>IT project showcase</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/gallery-8.jpg</image:loc>
+      <image:title>Gallery Work 8 - Innovation</image:title>
+      <image:caption>Innovation and creative solutions showcase</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Skills Section Images -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/#skills</loc>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/skill-photoshop.svg</image:loc>
+      <image:title>Adobe Photoshop Skill</image:title>
+      <image:caption>Proficiency in Adobe Photoshop</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/skill-illustrator.svg</image:loc>
+      <image:title>Adobe Illustrator Skill</image:title>
+      <image:caption>Proficiency in Adobe Illustrator</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/skill-figma.svg</image:loc>
+      <image:title>Figma Design Skill</image:title>
+      <image:caption>Proficiency in Figma design tool</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/skill-html-css.svg</image:loc>
+      <image:title>HTML & CSS Skill</image:title>
+      <image:caption>Web development with HTML and CSS</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/skill-javascript.svg</image:loc>
+      <image:title>JavaScript Skill</image:title>
+      <image:caption>JavaScript programming proficiency</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/skill-it-support.svg</image:loc>
+      <image:title>IT Support Skill</image:title>
+      <image:caption>Professional IT support and troubleshooting</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Partner/Testimonials Images -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/#testimonials</loc>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/partner-img/partner-1.jpg</image:loc>
+      <image:title>Client Testimonial 1</image:title>
+      <image:caption>Satisfied client testimonial</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/partner-img/partner-2.jpg</image:loc>
+      <image:title>Client Testimonial 2</image:title>
+      <image:caption>Satisfied client testimonial</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/partner-img/partner-3.jpg</image:loc>
+      <image:title>Client Testimonial 3</image:title>
+      <image:caption>Satisfied client testimonial</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/partner-img/partner-4.jpg</image:loc>
+      <image:title>Client Testimonial 4</image:title>
+      <image:caption>Satisfied client testimonial</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Contact/CTA Section -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/#contact</loc>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/whatsapp-icon.svg</image:loc>
+      <image:title>WhatsApp Contact</image:title>
+      <image:caption>Contact via WhatsApp</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://stalinedesign.netlify.app/assets/images/email-icon.svg</image:loc>
+      <image:title>Email Contact</image:title>
+      <image:caption>Contact via Email</image:caption>
+    </image:image>
+  </url>
+
+</urlset>

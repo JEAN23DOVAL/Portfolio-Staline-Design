@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  Sitemap multi-villes Cameroun + International
+  Cible: Douala, Yaoundé, Dschang, Bafoussam, Buea, Kribi, Garoua
+  + Régions internationales
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:geo="http://www.google.com/schemas/sitemap-geo/1.0">
+
+  <!-- CAMEROUN - VILLES PRINCIPALES -->
+  
+  <!-- Douala - Port principal, commerce -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?city=douala</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+    </geo:geo>
+  </url>
+
+  <!-- Yaoundé - Capitale politique -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?city=yaounde</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+    </geo:geo>
+  </url>
+
+  <!-- Dschang - Base primaire -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?city=dschang</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+    </geo:geo>
+  </url>
+
+  <!-- Bafoussam - Ouest montagneux -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?city=bafoussam</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+    </geo:geo>
+  </url>
+
+  <!-- Buea - Southwest -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?city=buea</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+    </geo:geo>
+  </url>
+
+  <!-- Kribi - Côte littérale sud -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?city=kribi</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+    </geo:geo>
+  </url>
+
+  <!-- Garoua - Nord -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?city=garoua</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+    </geo:geo>
+  </url>
+
+  <!-- RÉGIONS AFRIQUE DE L'OUEST -->
+  
+  <!-- Nigeria - Partenaire économique principal -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?region=nigeria</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Côte d'Ivoire -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?region=cote-divoire</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+
+  <!-- Ghana -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?region=ghana</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+
+  <!-- Sénégal -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?region=senegal</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- RÉGIONS INTERNATIONALES -->
+  
+  <!-- France - Diaspora importante -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?region=france</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Canada -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?region=canada</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.55</priority>
+  </url>
+
+  <!-- USA -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?region=usa</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.55</priority>
+  </url>
+
+  <!-- Belgique -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?region=belgique</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Suisse -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?region=suisse</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+</urlset>

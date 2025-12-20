@@ -1,4 +1,47 @@
-User-agent: *
+# User-agent: *
 Allow: /
+Allow: /assets/
+Allow: /css/
+Allow: /js/
 
+# Disallow bots non essentiels
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+# Sitemap
 Sitemap: https://stalinedesign.netlify.app/sitemap.xml
+Sitemap: https://stalinedesign.netlify.app/sitemap-cities.xml
+
+# Crawl-Delay
+Crawl-Delay: 1
+
+# Directives de cache
+# HTML - 24h
+# CSS/JS - 30j
+# Images - 30j
+
+# Directives géographiques
+# Cameroun principal
+# Villes: Douala, Yaoundé, Dschang, Bafoussam, Buea, Kribi, Garoua
+
+# Allow indexing of all pages
+User-agent: Googlebot
+Allow: /
+Crawl-Delay: 0.5
+
+User-agent: Bingbot
+Allow: /
+Crawl-Delay: 1
+
+User-agent: Slurp
+Allow: /
+Crawl-Delay: 1
+
+User-agent: DuckDuckBot
+Allow: /

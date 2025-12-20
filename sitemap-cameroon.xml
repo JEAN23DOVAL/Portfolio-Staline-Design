@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:geo="http://www.google.com/geo/schemas/sitemap/1.0">
+  
+  <!-- DOUALA - Priority 0.95 - Commerce, Port Principal -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?city=douala</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+      <![CDATA[
+        <kml xmlns="http://www.opengis.net/kml/2.2">
+          <Document>
+            <Placemark>
+              <name>Douala, Cameroon</name>
+              <Point>
+                <coordinates>9.7679,4.0511</coordinates>
+              </Point>
+            </Placemark>
+          </Document>
+        </kml>
+      ]]>
+    </geo:geo>
+  </url>
+
+  <!-- YAOUNDÉ - Priority 0.95 - Capitale Politique -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?city=yaounde</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+      <![CDATA[
+        <kml xmlns="http://www.opengis.net/kml/2.2">
+          <Document>
+            <Placemark>
+              <name>Yaoundé, Cameroon</name>
+              <Point>
+                <coordinates>11.5021,3.8667</coordinates>
+              </Point>
+            </Placemark>
+          </Document>
+        </kml>
+      ]]>
+    </geo:geo>
+  </url>
+
+  <!-- DSCHANG - Priority 0.90 - Base Primaire, Université -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?city=dschang</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+      <![CDATA[
+        <kml xmlns="http://www.opengis.net/kml/2.2">
+          <Document>
+            <Placemark>
+              <name>Dschang, Cameroon</name>
+              <Point>
+                <coordinates>10.4048,5.4413</coordinates>
+              </Point>
+            </Placemark>
+          </Document>
+        </kml>
+      ]]>
+    </geo:geo>
+  </url>
+
+  <!-- BAFOUSSAM - Priority 0.85 - Ouest, Région Montagne -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?city=bafoussam</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+      <![CDATA[
+        <kml xmlns="http://www.opengis.net/kml/2.2">
+          <Document>
+            <Placemark>
+              <name>Bafoussam, Cameroon</name>
+              <Point>
+                <coordinates>10.4167,5.7667</coordinates>
+              </Point>
+            </Placemark>
+          </Document>
+        </kml>
+      ]]>
+    </geo:geo>
+  </url>
+
+  <!-- BUEA - Priority 0.80 - Southwest Anglophone -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?city=buea</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+      <![CDATA[
+        <kml xmlns="http://www.opengis.net/kml/2.2">
+          <Document>
+            <Placemark>
+              <name>Buea, Cameroon</name>
+              <Point>
+                <coordinates>9.2412,4.1546</coordinates>
+              </Point>
+            </Placemark>
+          </Document>
+        </kml>
+      ]]>
+    </geo:geo>
+  </url>
+
+  <!-- KRIBI - Priority 0.75 - Côte Sud, Touristique -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?city=kribi</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+      <![CDATA[
+        <kml xmlns="http://www.opengis.net/kml/2.2">
+          <Document>
+            <Placemark>
+              <name>Kribi, Cameroon</name>
+              <Point>
+                <coordinates>9.9087,2.9391</coordinates>
+              </Point>
+            </Placemark>
+          </Document>
+        </kml>
+      ]]>
+    </geo:geo>
+  </url>
+
+  <!-- GAROUA - Priority 0.75 - Nord, Adamawa -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?city=garoua</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+      <![CDATA[
+        <kml xmlns="http://www.opengis.net/kml/2.2">
+          <Document>
+            <Placemark>
+              <name>Garoua, Cameroon</name>
+              <Point>
+                <coordinates>13.3939,9.3022</coordinates>
+              </Point>
+            </Placemark>
+          </Document>
+        </kml>
+      ]]>
+    </geo:geo>
+  </url>
+
+  <!-- KUMBA - Priority 0.70 - Southwest, Commercial -->
+  <url>
+    <loc>https://stalinedesign.netlify.app/?city=kumba</loc>
+    <lastmod>2025-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.70</priority>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+      <![CDATA[
+        <kml xmlns="http://www.opengis.net/kml/2.2">
+          <Document>
+            <Placemark>
+              <name>Kumba, Cameroon</name>
+              <Point>
+                <coordinates>9.4469,4.6360</coordinates>
+              </Point>
+            </Placemark>
+          </Document>
+        </kml>
+      ]]>
+    </geo:geo>
+  </url>
+
+</urlset>

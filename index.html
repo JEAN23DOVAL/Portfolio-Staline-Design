@@ -3,422 +3,1767 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio de Staline Design : graphiste créative et technicienne informatique. Création de logos, flyers, visuels, maintenance et impression professionnelle à Douala et partout au Cameroun.">
-    <!-- Open Graph pour réseaux sociaux -->
-    <meta property="og:title" content="Portfolio - Staline Design">
-    <meta property="og:description" content="Graphiste créative et technicienne informatique. Logos, flyers, maintenance, impression et conseils pour booster votre image.">
-    <meta property="og:image" content="https://stalinedesign.netlify.app/assets/logos/LOGO-STALINE4.png">
+    <meta name="description" content="Staline Design - Graphiste créative et Technicienne informatique. Création de logos, flyers, design graphique et maintenance informatique professionnelle au Cameroun.">
+    
+    <!-- Open Graph Meta Tags (Facebook, WhatsApp, LinkedIn) -->
+    <meta property="og:title" content="Staline Design | Graphiste & Technicienne IT">
+    <meta property="og:description" content="Experte en design graphique et maintenance informatique. Projets créatifs et solutions IT professionnelles. Découvrez mon portfolio.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://stalinedesign.netlify.app/">
+    <meta property="og:image" content="https://stalinedesign.netlify.app/assets/logos/LOGO-STALINE4.webp">
+    <meta property="og:image:type" content="image/webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="Staline Design">
+    <meta property="og:locale" content="fr_FR">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Staline Design | Graphiste & Technicienne IT">
+    <meta name="twitter:description" content="Portfolio professionnel de design graphique et maintenance informatique.">
+    <meta name="twitter:image" content="https://stalinedesign.netlify.app/assets/logos/LOGO-STALINE4.webp">
+    
+    <!-- LinkedIn Meta Tags -->
+    <meta property="article:author" content="Staline Design">
+    <meta property="article:published_time" content="2025-01-01">
+    <meta property="article:modified_time" content="2025-12-20">
+    
+    <!-- Additional SEO -->
+    <meta name="keywords" content="design graphique, logo, flyers, maintenance informatique, portfolio, Cameroun, Dschang">
+    <meta name="author" content="Staline Design">
+    <meta name="theme-color" content="#7C3AED">
 
-    <title>Portfolio - Staline-Design</title>
+    <title>Staline Design | Graphiste & Technicienne IT</title>
 
-    <!-- Perf : préconnexion aux serveurs Google Fonts -->
+    <!-- Preconnect pour performance -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <!-- Pour les annimations de scroll -->
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/logos/LOGO-STALINE4.webp" type="image/webp">
+    
+    <!-- Polices - OPTIMISÉES (WOFF2 + variantes réduites) -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Syne:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icônes Material - avec font-display pour performance -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&display=swap" />
+    
+    <!-- Animations AOS -->
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
 
-    <!-- Ajoutons le logo dans l'onglet du navigateur -->
-    <link rel="icon" href="assets/logos/LOGO-STALINE4.webp" type="image/webp">
-    <link href="https://fonts.googleapis.com/css2?family=Emilys+Candy&display=swap" rel="stylesheet">
-
-    <!-- Fichiers CSS -->
+    <!-- CSS principal -->
     <link rel="stylesheet" href="css/styles.css">
-
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="css/new-sections.css">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#7C3AED">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Staline Design">
+    
+    <!-- JSON-LD Schema (SEO Structuré) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Irice Staline Nanfack",
+        "jobTitle": "Graphiste & Technicienne Informatique",
+        "image": "https://stalinedesign.netlify.app/assets/logos/LOGO-STALINE4.webp",
+        "url": "https://stalinedesign.netlify.app",
+        "sameAs": [
+            "https://www.instagram.com/nanfackstaline",
+            "https://www.facebook.com/staline.design"
+        ],
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+237-677-37-41-75",
+            "contactType": "Customer Support",
+            "areaServed": "CM",
+            "availableLanguage": ["fr", "en"]
+        },
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "CM",
+            "addressLocality": "Dschang"
+        },
+        "knowsAbout": [
+            "Graphic Design",
+            "Logo Design",
+            "IT Support",
+            "Computer Maintenance",
+            "Network Management",
+            "Web Design",
+            "Printing Design"
+        ]
+    }
+    </script>
 </head>
 <body>
-    <!-- HEADER -->
 
-    <header data-aos="fade-up">
+    <!-- HEADER MODERNE -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Logo & Brand -->
+            <a href="#home" class="logo-brand">
+                <picture>
+                    <source srcset="assets/logos/LOGO-STALINE4.webp" type="image/webp">
+                    <img src="assets/logos/LOGO-STALINE4.png" alt="Logo Staline Design" class="logo" loading="lazy">
+                </picture>
+                <span class="brand-name">Staline Design</span>
+            </a>
 
-      <nav class="navbar" role="navigation" aria-label="Navigation principale" data-aos="fade-up">
-        <a href="index.html" class="navbar-brand">
-          <picture>
-            <source srcset="assets/logos/LOGO-STALINE4.webp" type="image/webp">
-            <img src="assets/logos/LOGO-STALINE4.png" alt="Logo de Staline" class="logo" loading="lazy">
-          </picture>
-          <span class="brand-name">Staline Design</span>
-        </a>
+            <!-- Navigation Desktop -->
+            <nav class="navbar" role="navigation" aria-label="Navigation principale">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link">Accueil</a></li>
+                    <li><a href="#about" class="nav-link">À Propos</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#skills" class="nav-link">Compétences</a></li>
+                    <li><a href="#formations" class="nav-link">Formations</a></li>
+                </ul>
+            </nav>
 
-        <span class="material-symbols-outlined openMenu" aria-label="Ouvrir le menu">menu</span>
-        <span class="material-symbols-outlined closeMenu" aria-label="Fermer le menu">close</span>
+            <!-- CTA & Burger -->
+            <div class="header-actions">
+                <a href="https://wa.me/237677374175" class="btn-header-primary">
+                    <span class="material-symbols-rounded">chat</span>
+                    <span>Discuter</span>
+                </a>
+                
+                <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+                    <div class="hamburger">
+                        <span class="line line-1"></span>
+                        <span class="line line-2"></span>
+                        <span class="line line-3"></span>
+                    </div>
+                </button>
+            </div>
+        </div>
 
-        <ul class="nav-menu">
-          <li><a href="#hero">Accueil</a></li>
-          <li><a href="#about-me">À propos</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#last-projets">Projets</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-
-      </nav>
+        <!-- Navigation Mobile -->
+        <nav class="navbar-mobile" role="navigation" aria-label="Navigation mobile">
+            <ul class="nav-links-mobile">
+                <li><a href="#home" class="nav-link-mobile">Accueil</a></li>
+                <li><a href="#about" class="nav-link-mobile">À Propos</a></li>
+                <li><a href="#services" class="nav-link-mobile">Services</a></li>
+                <li><a href="#portfolio" class="nav-link-mobile">Portfolio</a></li>
+                <li><a href="#skills" class="nav-link-mobile">Compétences</a></li>
+                <li><a href="#formations" class="nav-link-mobile">Formations</a></li>
+                <li><a href="#pricing" class="nav-link-mobile">Tarifs</a></li>
+                <li><a href="#faq" class="nav-link-mobile">FAQ</a></li>
+                <li><a href="#blog" class="nav-link-mobile">Blog</a></li>
+                <li><a href="#contact" class="nav-link-mobile">Contact</a></li>
+                <li class="mobile-cta-wrapper">
+                    <a href="https://wa.me/237677374175" class="btn-mobile-cta">
+                        <span class="material-symbols-rounded">chat</span>
+                        Discuter sur WhatsApp
+                    </a>
+                </li>
+            </ul>
+        </nav>
     </header>
 
-    <!-- Contenu principal du site -->
+    <!-- MAIN CONTENT -->
     <main>
-      <!-- Section Hero -->
-      <section id="hero" class="hero" data-aos="fade-up">
-          <div class="hero-container">
-      
-              <!-- Texte principal -->
-              <div class="hero-text" data-aos="fade-up">
-                  <p class="name">IRICE STALINE</p>
-                  <h1>
-                      SALUT ! JE SUIS <span class="highlight">STALINE</span>
-                  </h1>
+        <!-- SECTION HÉRO - DUAL DESIGN & IT -->
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <!-- Gauche: Design Graphique -->
+                <div class="hero-card hero-design" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="hero-visual">
+                        <div class="design-icon">
+                            <span class="material-symbols-rounded">palette</span>
+                        </div>
+                        <svg class="bg-pattern" viewBox="0 0 200 200">
+                            <circle cx="100" cy="100" r="80" fill="none" stroke="currentColor" opacity="0.1"/>
+                            <circle cx="100" cy="100" r="60" fill="none" stroke="currentColor" opacity="0.15"/>
+                            <circle cx="100" cy="100" r="40" fill="none" stroke="currentColor" opacity="0.2"/>
+                        </svg>
+                    </div>
+                    <h1 class="hero-title">Graphiste<br><span class="highlight-design">Créative</span></h1>
+                    <p class="hero-subtitle">Design graphique qui captive et marque les esprits</p>
+                    <ul class="hero-features">
+                        <li><span class="material-symbols-rounded">check_circle</span> Logos & identité visuelle</li>
+                        <li><span class="material-symbols-rounded">check_circle</span> Flyers & supports print</li>
+                        <li><span class="material-symbols-rounded">check_circle</span> Branding professionnel</li>
+                    </ul>
+                </div>
 
-                  <h2 class="work-text">
-                      <span class="makword">JE SUIS </span><span class="typing"><span class="text"></span><span class="cursor"></span></span>
-                  </h2>
+                <!-- Droite: Maintenance IT -->
+                <div class="hero-card hero-tech" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+                    <div class="hero-visual">
+                        <div class="tech-icon">
+                            <span class="material-symbols-rounded">settings</span>
+                        </div>
+                        <svg class="bg-pattern" viewBox="0 0 200 200">
+                            <rect x="40" y="40" width="120" height="120" fill="none" stroke="currentColor" opacity="0.1"/>
+                            <rect x="60" y="60" width="80" height="80" fill="none" stroke="currentColor" opacity="0.15"/>
+                            <rect x="80" y="80" width="40" height="40" fill="none" stroke="currentColor" opacity="0.2"/>
+                        </svg>
+                    </div>
+                    <h1 class="hero-title">Technicienne<br><span class="highlight-tech">Informatique</span></h1>
+                    <p class="hero-subtitle">Solutions IT fiables et performance optimisée</p>
+                    <ul class="hero-features">
+                        <li><span class="material-symbols-rounded">check_circle</span> Maintenance informatique</li>
+                        <li><span class="material-symbols-rounded">check_circle</span> Dépannage & optimisation</li>
+                        <li><span class="material-symbols-rounded">check_circle</span> Sécurité & support</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="hero-scroll" data-aos="fade-up" data-aos-delay="400">
+                <p>Découvrez mon travail</p>
+                <span class="material-symbols-rounded scroll-icon">expand_more</span>
+            </div>
+        </section>
 
-                  <p class="subtitle">
-                    Graphiste créative, je conçois des logos, flyers et visuels uniques pour valoriser votre marque.  
-                    Je propose aussi la maintenance et l’optimisation de vos équipements informatiques, pour un service complet et fiable.  
-                    Ensemble, donnons vie à vos idées et propulsons votre projet !
-                  </p>
-                  
-                  <!-- Bouton d’action (CTA) -->
-                  
-                  <div class="media-cta" data-aos="fade-up">
-                      <a href="#contact" class="btn-primary">Enter en contact →</a>
+        <!-- SECTION 1: PRÉSENTATION DUALE -->
+        <section id="about" class="about">
+            <div class="section-container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-label">QUI SUIS-JE ?</span>
+                    <h2>Irice Staline Nanfack</h2>
+                    <p>Experte en création visuelle et solutions informatiques</p>
+                </div>
 
-                      <div class="social">
-                          <a href="#">
+                <div class="about-grid">
+                    <!-- Card Design -->
+                    <div class="about-card about-card-design" data-aos="fade-up" data-aos-delay="100">
+                        <div class="about-icon">
+                            <span class="material-symbols-rounded">brush</span>
+                        </div>
+                        <h3>Design Graphique</h3>
+                        <p>Création d'identités visuelles fortes qui reflètent l'essence de votre marque. Logos, flyers, banderoles et supports print professionnels.</p>
+                        <div class="stats">
+                            <div class="stat">
+                                <h4>138+</h4>
+                                <p>Projets réalisés</p>
+                            </div>
+                            <div class="stat">
+                                <h4>100%</h4>
+                                <p>Satisfait</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card IT -->
+                    <div class="about-card about-card-tech" data-aos="fade-up" data-aos-delay="200">
+                        <div class="about-icon">
+                            <span class="material-symbols-rounded">memory</span>
+                        </div>
+                        <h3>Maintenance IT</h3>
+                        <p>Expertise en dépannage, optimisation et sécurité informatique. Support réactif pour garantir la fiabilité de vos équipements.</p>
+                        <div class="stats">
+                            <div class="stat">
+                                <h4>112+</h4>
+                                <p>Clients servis</p>
+                            </div>
+                            <div class="stat">
+                                <h4>3+</h4>
+                                <p>Années d'exp</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: SERVICES DÉTAILLÉS -->
+        <section id="services" class="services">
+            <div class="section-container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-label">MES SERVICES</span>
+                    <h2>Tout ce que je propose</h2>
+                    <p>Des solutions créatives et techniques complètes</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Design Services -->
+                    <div class="service-column">
+                        <h3 class="service-category">Design Graphique</h3>
+                        <div class="services-list">
+                            <div class="service-item" data-aos="fade-up" data-aos-delay="50">
+                                <span class="service-icon">
+                                    <span class="material-symbols-rounded">circle</span>
+                                </span>
+                                <div>
+                                    <h4>Logo & Identité</h4>
+                                    <p>Création de logos uniques et cohérents</p>
+                                </div>
+                            </div>
+                            <div class="service-item" data-aos="fade-up" data-aos-delay="100">
+                                <span class="service-icon">
+                                    <span class="material-symbols-rounded">circle</span>
+                                </span>
+                                <div>
+                                    <h4>Supports Print</h4>
+                                    <p>Flyers, brochures, cartes de visite</p>
+                                </div>
+                            </div>
+                            <div class="service-item" data-aos="fade-up" data-aos-delay="150">
+                                <span class="service-icon">
+                                    <span class="material-symbols-rounded">circle</span>
+                                </span>
+                                <div>
+                                    <h4>Branding Complet</h4>
+                                    <p>Guideline et charte graphique</p>
+                                </div>
+                            </div>
+                            <div class="service-item" data-aos="fade-up" data-aos-delay="200">
+                                <span class="service-icon">
+                                    <span class="material-symbols-rounded">circle</span>
+                                </span>
+                                <div>
+                                    <h4>Impression Pro</h4>
+                                    <p>Qualité professionnelle garantie</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- IT Services -->
+                    <div class="service-column">
+                        <h3 class="service-category">Maintenance IT</h3>
+                        <div class="services-list">
+                            <div class="service-item" data-aos="fade-up" data-aos-delay="50">
+                                <span class="service-icon">
+                                    <span class="material-symbols-rounded">circle</span>
+                                </span>
+                                <div>
+                                    <h4>Dépannage</h4>
+                                    <p>Résolution rapide des problèmes</p>
+                                </div>
+                            </div>
+                            <div class="service-item" data-aos="fade-up" data-aos-delay="100">
+                                <span class="service-icon">
+                                    <span class="material-symbols-rounded">circle</span>
+                                </span>
+                                <div>
+                                    <h4>Optimisation</h4>
+                                    <p>Amélioration des performances</p>
+                                </div>
+                            </div>
+                            <div class="service-item" data-aos="fade-up" data-aos-delay="150">
+                                <span class="service-icon">
+                                    <span class="material-symbols-rounded">circle</span>
+                                </span>
+                                <div>
+                                    <h4>Sécurité</h4>
+                                    <p>Protection contre les menaces</p>
+                                </div>
+                            </div>
+                            <div class="service-item" data-aos="fade-up" data-aos-delay="200">
+                                <span class="service-icon">
+                                    <span class="material-symbols-rounded">circle</span>
+                                </span>
+                                <div>
+                                    <h4>Support 24/7</h4>
+                                    <p>Assistance réactive toujours dispo</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: PORTFOLIO & PROJETS -->
+        <section id="portfolio" class="portfolio">
+            <div class="section-container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-label">MON TRAVAIL</span>
+                    <h2>Portfolio des projets</h2>
+                    <p>Découvrez une sélection de mes réalisations</p>
+                </div>
+
+                <div class="portfolio-tabs" data-aos="fade-up" data-aos-delay="100">
+                    <button class="tab-btn active" data-filter="all">Tous</button>
+                    <button class="tab-btn" data-filter="design">Design</button>
+                    <button class="tab-btn" data-filter="it">Projets IT</button>
+                </div>
+
+                <div class="portfolio-grid">
+                    <!-- Design Projects -->
+                    <div class="portfolio-item design" data-aos="zoom-in">
+                        <div class="portfolio-image">
                             <picture>
-                              <source srcset="assets/logos/whats.webp" type="image/webp">
-                              <img src="assets/logos/whats.jpg" alt="Whatsapp">
+                                <source srcset="assets/images/projets-img/projet2.webp" type="image/webp">
+                                <img src="assets/images/projets-img/projet2.jpg" alt="Projet design">
                             </picture>
-                          </a>
-                          <a href="#">
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-tag">Design</span>
+                            <h3>Branding Complet</h3>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item design" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="portfolio-image">
                             <picture>
-                              <source srcset="assets/logos/facb.webp" type="image/webp">
-                              <img src="assets/logos/facb.jpg" alt="Facebook">
+                                <source srcset="assets/images/projets-img/projet4.webp" type="image/webp">
+                                <img src="assets/images/projets-img/projet4.jpg" alt="Projet design">
                             </picture>
-                          </a>
-                          <a href="#">
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-tag">Design</span>
+                            <h3>Flyer Marketing</h3>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item design" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="portfolio-image">
                             <picture>
-                              <source srcset="assets/logos/inst.webp" type="image/webp">
-                              <img src="assets/logos/inst.jpg" alt="Instagram">
+                                <source srcset="assets/images/projets-img/projet8.webp" type="image/webp">
+                                <img src="assets/images/projets-img/projet8.jpg" alt="Projet design">
                             </picture>
-                          </a>
-                      </div>
-                  </div>
-              </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-tag">Design</span>
+                            <h3>Flyer Marketing</h3>
+                        </div>
+                    </div>
 
-              <!-- Image illustrative -->
-              <div class="hero-image" data-aos="fade-up">
-                  <div class="back-image">
-                    <picture>
-                      <source srcset="assets/images/staline.webp" type="image/webp">
-                      <img src="assets/images/staline.png" alt="Illustration de design graphique">
-                    </picture>
-                  </div>
-              </div>
+                    <div class="portfolio-item design" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="portfolio-image">
+                            <picture>
+                                <source srcset="assets/images/projets-img/projet11.webp" type="image/webp">
+                                <img src="assets/images/projets-img/projet11.jpg" alt="Projet design">
+                            </picture>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-tag">Design</span>
+                            <h3>Flyer Marketing</h3>
+                        </div>
+                    </div>
 
-          </div>
-      </section>
+                    <div class="portfolio-item design" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="portfolio-image">
+                            <picture>
+                                <source srcset="assets/images/projets-img/projet13.webp" type="image/webp">
+                                <img src="assets/images/projets-img/projet13.jpg" alt="Projet design">
+                            </picture>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-tag">Design</span>
+                            <h3>Flyer Marketing</h3>
+                        </div>
+                    </div>
 
-      <section id="partner" class="partner" data-aos="fade-up">
-          <div class="partner-track" data-aos="zoom-in">
-              <picture>
-                <source srcset="assets/images/partner-img/partner1.webp" type="image/webp">
-                <img src="assets/images/partner-img/partner1.png" alt="Logo Adobe Photoshop, logiciel de retouche photo professionnel" loading="lazy">
-              </picture>
-              <picture>
-                <source srcset="assets/images/partner-img/partner8.webp" type="image/webp">
-                <img src="assets/images/partner-img/partner8.png" alt="Logo Cisco, solutions réseau et sécurité informatique" loading="lazy">
-              </picture>
-              <picture>
-                <source srcset="assets/images/partner-img/partner6.webp" type="image/webp">
-                <img src="assets/images/partner-img/partner6.png" alt="Logo Microsoft Word, traitement de texte" loading="lazy">
-              </picture>
-              <picture>
-                <source srcset="assets/images/partner-img/partner14.webp" type="image/webp">
-                <img src="assets/images/partner-img/partner14.png" alt="Logo Microsoft PowerPoint, création de présentations" loading="lazy">
-              </picture>
-              <picture>
-                <source srcset="assets/images/partner-img/partner7.webp" type="image/webp">
-                <img src="assets/images/partner-img/partner7.png" alt="Logo Microsoft Excel, tableur et analyse de données" loading="lazy">
-              </picture>
-              <picture>
-                <source srcset="assets/images/partner-img/partner3.webp" type="image/webp">
-                <img src="assets/images/partner-img/partner3.png" alt="Logo Adobe Illustrator, illustration vectorielle" loading="lazy">
-              </picture>
-              <picture>
-                <source srcset="assets/images/partner-img/partner10.webp" type="image/webp">
-                <img src="assets/images/partner-img/partner10.png" alt="Logo Adobe InDesign, mise en page professionnelle" loading="lazy">
-              </picture>
+                    <div class="portfolio-item design" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="portfolio-image">
+                            <picture>
+                                <source srcset="assets/images/projets-img/projet17.webp" type="image/webp">
+                                <img src="assets/images/projets-img/projet17.jpg" alt="Projet design">
+                            </picture>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-tag">Design</span>
+                            <h3>Flyer Marketing</h3>
+                        </div>
+                    </div>
 
-              <!-- Duplication pour effet infini -->
-              <picture>
-                <source srcset="assets/images/partner-img/partner1.webp" type="image/webp">
-                <img src="assets/images/partner-img/partner1.png" alt="Logo Adobe Photoshop, logiciel de retouche photo professionnel" loading="lazy">
-              </picture>
-              <picture>
-                <source srcset="assets/images/partner-img/partner8.webp" type="image/webp">
-                <img src="assets/images/partner-img/partner8.png" alt="Logo Cisco, solutions réseau et sécurité informatique" loading="lazy">
-              </picture>
-              <picture>
-                <source srcset="assets/images/partner-img/partner6.webp" type="image/webp">
-                <img src="assets/images/partner-img/partner6.png" alt="Logo Microsoft Word, traitement de texte" loading="lazy">
-              </picture>
-              <picture>
-                <source srcset="assets/images/partner-img/partner14.webp" type="image/webp">
-                <img src="assets/images/partner-img/partner14.png" alt="Logo Microsoft PowerPoint, création de présentations" loading="lazy">
-              </picture>
-              <picture>
-                <source srcset="assets/images/partner-img/partner7.webp" type="image/webp">
-                <img src="assets/images/partner-img/partner7.png" alt="Logo Microsoft Excel, tableur et analyse de données" loading="lazy">
-              </picture>
-              <picture>
-                <source srcset="assets/images/partner-img/partner3.webp" type="image/webp">
-                <img src="assets/images/partner-img/partner3.png" alt="Logo Adobe Illustrator, illustration vectorielle" loading="lazy">
-              </picture>
-              <picture>
-                <source srcset="assets/images/partner-img/partner10.webp" type="image/webp">
-                <img src="assets/images/partner-img/partner10.png" alt="Logo Adobe InDesign, mise en page professionnelle" loading="lazy">
-              </picture>
-          </div>
-      </section>
+                    <div class="portfolio-item design" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="portfolio-image">
+                            <picture>
+                                <source srcset="assets/images/projets-img/projet18.webp" type="image/webp">
+                                <img src="assets/images/projets-img/projet18.jpg" alt="Projet design">
+                            </picture>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-tag">Design</span>
+                            <h3>Flyer Marketing</h3>
+                        </div>
+                    </div>
 
-          <!-- sections À propos -->
+                    <div class="portfolio-item design" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="portfolio-image">
+                            <picture>
+                                <source srcset="assets/images/projets-img/projet5.webp" type="image/webp">
+                                <img src="assets/images/projets-img/projet5.png" alt="Projet design">
+                            </picture>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-tag">Design</span>
+                            <h3>Logo Professionnel</h3>
+                        </div>
+                    </div>
 
-      <section id="about-me" class="about-me" data-aos="fade-up">
-          <div class="slider-about" data-aos="zoom-in">
-            <picture>
-              <source srcset="assets/images/about-img/IMG-20231201-WA0014_2-removebg-preview.webp" type="image/webp">
-              <img src="assets/images/about-img/IMG-20231201-WA0014_2-removebg-preview.png" alt="À propos Staline" class="about-image" loading="lazy">
-            </picture>
-          </div>
+                    <div class="portfolio-item design" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="portfolio-image">
+                            <picture>
+                                <source srcset="assets/images/projets-img/projet6.webp" type="image/webp">
+                                <img src="assets/images/projets-img/projet6.png" alt="Projet design">
+                            </picture>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-tag">Design</span>
+                            <h3>Flyer Marketing</h3>
+                        </div>
+                    </div>
 
-          <div class="text-about" data-aos="fade-up">
-              <p class="about-tittle">À propos de nous</p>
-              <h2 class="about-subtitle">
-                  
-              </h2>
+                    <!-- IT Projects -->
+                    <div class="portfolio-item it" data-aos="zoom-in">
+                        <div class="portfolio-image it-project">
+                            <div class="it-visual">
+                                <span class="material-symbols-rounded">computer</span>
+                            </div>
+                            <p>Optimisation PC</p>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-tag">IT</span>
+                            <h3>Optimisation Système</h3>
+                        </div>
+                    </div>
 
-              <p class="about-text"> </p>
+                    <div class="portfolio-item it" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="portfolio-image it-project">
+                            <div class="it-visual">
+                                <span class="material-symbols-rounded">security</span>
+                            </div>
+                            <p>Sécurité IT</p>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-tag">IT</span>
+                            <h3>Sécurisation Système</h3>
+                        </div>
+                    </div>
 
-              <div class="about-card">
-
-                  <div class="card">
-                      <h3 class="card-number" data-target="112">0+</h3>
-                      <p class="card-text">Clients satisfaits</p>
-                  </div>
-
-                  <div class="card">
-                      <h3 class="card-number" data-target="138">0+</h3>
-                      <p class="card-text">Projets Réalisés</p>
-                  </div>
-
-                  <div class="card">
-                      <h3 class="card-number" data-target="3">0+</h3>
-                      <p class="card-text">Années d'expérience</p>
-                  </div>
-
-              </div>
-
-              <a href="#contact" class="about-link">Enter en contact</a>
-          </div>
-      </section>
-
-      <!-- Sections pour la présentation des services. -->
-      <section id="services" class="services" data-aos="fade-up">
-          <div class="text-services" data-aos="fade-up">
-              <p class="services-title">Nos services</p>
-              <h2 class="subtititle-services">Que faissons-nous ?</h2>
-              <hr class="line-services">
-              <p class="desciption-services">
-                Chez Staline-Design, nous vous accompagnons dans la réussite de vos projets grâce à une expertise complète : design graphique, maintenance informatique, impression professionnelle et conseil personnalisé. Notre équipe met tout en œuvre pour valoriser votre image, booster votre communication et garantir la fiabilité de vos outils. Profitez d’un service sur-mesure, réactif et passionné, pour faire passer votre entreprise au niveau supérieur.
-
-                <span class="space-services">Contactez-nous pour transformer vos idées en succès et bénéficier d’un accompagnement de qualité, adapté à vos besoins.</span>
-              </p>
-
-              <div class="link-center">
-                <a href="#" class="link-services">Voir plus</a>
-              </div>
-          </div>
-
-          <div class="card-services" data-aos="fade-up">
-            <div class="card service-design">
-              <span class="service-icon material-symbols-outlined">brush</span>
-              <h3 class="card-number">Design Graphique</h3>
-              <p class="card-text">Création de logos, flyers, affiches et visuels uniques pour votre marque.</p>
+                    <div class="portfolio-item it" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="portfolio-image it-project">
+                            <div class="it-visual">
+                                <span class="material-symbols-rounded">router</span>
+                            </div>
+                            <p>Réseau & Connectivité</p>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-tag">IT</span>
+                            <h3>Configuration Réseau</h3>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="card service-maintenance">
-              <span class="service-icon material-symbols-outlined">settings</span>
-              <h3 class="card-number">Maintenance Informatique</h3>
-              <p class="card-text">Assistance, dépannage, optimisation et sécurité de vos équipements informatiques.</p>
+        </section>
+
+        <!-- SECTION 4: COMPÉTENCES -->
+        <section id="skills" class="skills">
+            <div class="section-container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-label">COMPÉTENCES</span>
+                    <h2>Expertise & Maîtrise</h2>
+                    <p>Les outils et technologies que je maîtrise</p>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Design Skills -->
+                    <div class="skill-category" data-aos="fade-up">
+                        <h3>Design Graphique</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span>Adobe Photoshop</span>
+                                    <span class="skill-percentage">95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span>Adobe Illustrator</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span>Adobe InDesign</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span>Figma</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- IT Skills -->
+                    <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                        <h3>Maintenance IT</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span>Dépannage Matériel</span>
+                                    <span class="skill-percentage">92%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 92%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span>Optimisation Système</span>
+                                    <span class="skill-percentage">88%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 88%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span>Sécurité Informatique</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span>Réseau & Installation</span>
+                                    <span class="skill-percentage">83%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 83%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="certifications" data-aos="fade-up" data-aos-delay="200">
+                    <h3>Certifications</h3>
+                    <div class="cert-list">
+                        <div class="cert-badge">
+                            <span class="material-symbols-rounded">verified</span>
+                            <p>Diplôme Qualification Maintenance IT (2024)</p>
+                        </div>
+                        <div class="cert-badge">
+                            <span class="material-symbols-rounded">verified</span>
+                            <p>Attestation Infographie IFPLI (2023)</p>
+                        </div>
+                        <div class="cert-badge">
+                            <span class="material-symbols-rounded">verified</span>
+                            <p>Baccalauréat D (2023)</p>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="card service-print">
-              <span class="service-icon material-symbols-outlined">print</span>
-              <h3 class="card-number">Impression</h3>
-              <p class="card-text">Impression professionnelle de tous vos supports : cartes, brochures, bâches...</p>
+        </section>
+
+        <!-- SECTION 5: GALERIE PHOTOS ÉPOUSTOUFLANTE -->
+        <section id="gallery" class="gallery">
+            <div class="section-container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-label">MA GALERIE</span>
+                    <h2>Parcours & Moments</h2>
+                    <p>Découvrez mes expériences professionnelles et personnelles</p>
+                </div>
+
+                <!-- Galerie Masonry avec Parallaxe -->
+                <div class="gallery-masonry" data-aos="fade-up" data-aos-delay="100">
+                    <!-- Professionnel 1 -->
+                    <div class="gallery-item item-large" data-parallax="0.3">
+                        <div class="gallery-image">
+                            <picture>
+                                <source srcset="assets/images/about-img/image-1.webp" type="image/webp">
+                                <img src="assets/images/about-img/image-1.jpg" alt="Staline - Professionnel 1" loading="lazy">
+                            </picture>
+                            <div class="gallery-overlay">
+                                <p>Gallerie</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Partner 1 -->
+                    <div class="gallery-item item-small" data-parallax="0.2">
+                        <div class="gallery-image">
+                            <picture>
+                                <source srcset="assets/images/about-img/image-2.webp" type="image/webp">
+                                <img src="assets/images/about-img/image-2.jpg" alt="Staline - Professionnel 1" loading="lazy">
+                            </picture>
+                            <div class="gallery-overlay">
+                                <p>Gallerie</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Partner 3 -->
+                    <div class="gallery-item item-medium" data-parallax="0.25">
+                        <div class="gallery-image">
+                            <picture>
+                                <source srcset="assets/images/about-img/image-3.webp" type="image/webp">
+                                <img src="assets/images/about-img/image-3.jpg" alt="Staline - Professionnel 1" loading="lazy">
+                            </picture>
+                            <div class="gallery-overlay">
+                                <p>Gallerie</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Professionnel 2 -->
+                    <div class="gallery-item item-medium" data-parallax="0.35">
+                        <div class="gallery-image">
+                            <picture>
+                                <source srcset="assets/images/about-img/image-4.webp" type="image/webp">
+                                <img src="assets/images/about-img/image-4.jpg" alt="Staline - Professionnel 1" loading="lazy">
+                            </picture>
+                            <div class="gallery-overlay">
+                                <p>Gallerie</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Partner 6 -->
+                    <div class="gallery-item item-small" data-parallax="0.2">
+                        <div class="gallery-image">
+                            <picture>
+                                <source srcset="assets/images/about-img/image-5.webp" type="image/webp">
+                                <img src="assets/images/about-img/image-5.jpg" alt="Staline - Professionnel 1" loading="lazy">
+                            </picture>
+                            <div class="gallery-overlay">
+                                <p>Gallerie</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Partner 7 -->
+                    <div class="gallery-item item-large" data-parallax="0.3">
+                        <div class="gallery-image">
+                            <picture>
+                                <source srcset="assets/images/about-img/image-6.webp" type="image/webp">
+                                <img src="assets/images/about-img/image-6.jpg" alt="Staline - Professionnel 1" loading="lazy">
+                            </picture>
+                            <div class="gallery-overlay">
+                                <p>Gallerie</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Partner 8 -->
+                    <div class="gallery-item item-medium" data-parallax="0.25">
+                        <div class="gallery-image">
+                            <picture>
+                                <source srcset="assets/images/about-img/image-7.webp" type="image/webp">
+                                <img src="assets/images/about-img/image-7.jpg" alt="Staline - Professionnel 1" loading="lazy">
+                            </picture>
+                            <div class="gallery-overlay">
+                                <p>Gallerie</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Partner 10 -->
+                    <div class="gallery-item item-small" data-parallax="0.2">
+                        <div class="gallery-image">
+                            <picture>
+                                <source srcset="assets/images/about-img/image-8.webp" type="image/webp">
+                                <img src="assets/images/about-img/image-8.jpg" alt="Staline - Professionnel 1" loading="lazy">
+                            </picture>
+                            <div class="gallery-overlay">
+                                <p>Gallerie</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Partner 14 -->
+                    <div class="gallery-item item-medium" data-parallax="0.3">
+                        <div class="gallery-image">
+                            <picture>
+                                <source srcset="assets/images/about-img/image-9.webp" type="image/webp">
+                                <img src="assets/images/about-img/image-9.jpg" alt="Staline - Professionnel 1" loading="lazy">
+                            </picture>
+                            <div class="gallery-overlay">
+                                <p>Gallerie</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CTA Gallery -->
+                <div class="gallery-cta" data-aos="fade-up" data-aos-delay="200">
+                    <p>Intéressé par une collaboration ?</p>
+                    <a href="https://wa.me/237677374175" class="btn btn-primary">
+                        <span class="material-symbols-rounded">chat</span>
+                        Discutons ensemble
+                    </a>
+                </div>
             </div>
-            <div class="card service-conseil">
-              <span class="service-icon material-symbols-outlined">support_agent</span>
-              <h3 class="card-number">Conseil & Accompagnement</h3>
-              <p class="card-text">Stratégie visuelle, conseils personnalisés et suivi de projet pour réussir !</p>
+        </section>
+
+        <!-- SECTION 5: TÉMOIGNAGES -->
+        <section class="testimonials">
+            <div class="section-container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-label">AVIS CLIENTS</span>
+                    <h2>Ce qu'on dit de moi</h2>
+                    <p>Les retours de mes clients satisfaits</p>
+                </div>
+
+                <div class="testimonials-grid">
+                    <div class="testimonial-card" data-aos="fade-up">
+                        <div class="testimonial-stars">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                        <p class="testimonial-text">"Logo magnifique et professionnel ! Staline a vraiment compris ma vision et livré du travail de qualité."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">MD</div>
+                            <div>
+                                <p class="author-name">Marie D.</p>
+                                <p class="author-role">Entrepreneuse</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="testimonial-stars">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                        <p class="testimonial-text">"Mon ordinateur tourne comme neuf ! Intervention rapide et prix vraiment correct. Je recommande vivement."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">JP</div>
+                            <div>
+                                <p class="author-name">Jean P.</p>
+                                <p class="author-role">Profession Libérale</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="testimonial-stars">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                        <p class="testimonial-text">"Branding complet réussi ! Flyers imprimés avec qualité supérieure. Un vrai partenaire pour mon business."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">SA</div>
+                            <div>
+                                <p class="author-name">Stéphane A.</p>
+                                <p class="author-role">Commerçant</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-          </div>
-      </section>
+        </section>
 
-      <!-- section projets  -->
-          <section id="last-projets" class="last-projets" data-aos="fade-up">
-              <div class="text-projets" data-aos="fade-up">
-                  <p class="projets-title">MON TRAVAIL</p>
-                  <h2 class="subtitle-projets">PROJETS RÉCENTS</h2>
-              </div>
+        <!-- SECTION 6: TIMELINE PARCOURS -->
+        <section class="timeline">
+            <div class="section-container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-label">PARCOURS</span>
+                    <h2>Expérience & Formation</h2>
+                    <p>Mon évolution professionnelle</p>
+                </div>
 
-              <div class="projets-carousel" data-aos="zoom-in">
-                  <!-- rail contenant les slides. La "center" est dans le HTML -->
-                  <div class="projets-images">
-                      <!-- image centrale (déjà dans le HTML) -->
-                      <div class="projets-item center">
-                          <img src="assets/images/projets-img/projet4.jpg" alt="Projet central" loading="lazy">
-                      </div>
-                  <!-- Les 6 autres (3 gauche + 3 droite) seront créées par JS -->
-                  </div>
+                <div class="timeline-content">
+                    <!-- Formation -->
+                    <div class="timeline-track">
+                        <h3 class="timeline-section-title" data-aos="fade-up">Formation Académique</h3>
+                        
+                        <div class="timeline-item" data-aos="fade-up">
+                            <div class="timeline-marker">
+                                <span class="material-symbols-rounded">school</span>
+                            </div>
+                            <div class="timeline-content-box">
+                                <h4>Baccalauréat D</h4>
+                                <p class="timeline-date">2023</p>
+                                <p class="timeline-location">Lycée Bilingue de Zenmeh</p>
+                            </div>
+                        </div>
 
-                  <!-- contrôles -->
-                  <div class="projets-buttons">
-                      <button class="prev" aria-label="Précédent">Précédent</button>
-                      <button class="pause" aria-label="Pause">
-                        <span class="material-symbols-outlined pause-icon">pause</span>
-                      </button>
-                      <button class="next" aria-label="Suivant">Suivant</button>
-                  </div>
-              </div>
-          </section>
+                        <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                            <div class="timeline-marker">
+                                <span class="material-symbols-rounded">school</span>
+                            </div>
+                            <div class="timeline-content-box">
+                                <h4>Probatoire D</h4>
+                                <p class="timeline-date">2021</p>
+                                <p class="timeline-location">Lycée Bilingue de Zenmeh</p>
+                            </div>
+                        </div>
 
-      <!-- Section Contact -->
-      <section id="contact" class="contact-section" data-aos="fade-up">
-        <div class="contact-container">
-          
-          <!-- Carte WhatsApp -->
-          
-          <div class="contact-whatsapp" data-aos="fade-up">
-            <div class="whatsapp-card whatsapp">
-              <div class="whatsapp-avatar">
-                <picture>
-                  <source srcset="assets/images/staline-1.webp" type="image/webp">
-                  <img src="assets/images/staline-1.jpg" alt="Profil WhatsApp" loading="lazy" />
-                </picture>
-              </div>
-              <div class="whatsapp-content">
-                <h3 class="whatsapp-name">Staline Design</h3>
-                <p class="whatsapp-message">Contactez-nous directement sur WhatsApp pour un service rapide !</p>
-                <form class="whatsapp-form" onsubmit="return sendWhatsAppMessage(event)">
-                  <label for="whatsapp-input" class="visually-hidden">Votre message WhatsApp</label>
-                  <textarea class="whatsapp-input" placeholder="Votre message..." required></textarea>
-                  <button type="submit" class="whatsapp-send">Envoyer sur WhatsApp</button>
-                  <div class="whatsapp-feedback" style="display:none; color:#128C7E; font-size:0.95em; margin-top:6px;">
-                    <span class="spinner" style="display:inline-block;font: size 10px;width:16px;height:16px;border:2px solid #128C7E;border-top:2px solid transparent;border-radius:50%;animation:spin 1s linear infinite;vertical-align:middle;margin-right:6px;"></span>
-                    Ouverture de WhatsApp…
-                  </div>
-                </form>
-              </div>
+                        <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                            <div class="timeline-marker">
+                                <span class="material-symbols-rounded">school</span>
+                            </div>
+                            <div class="timeline-content-box">
+                                <h4>BEPC</h4>
+                                <p class="timeline-date">2018</p>
+                                <p class="timeline-location">Lycée Bilingue de Zenmeh</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Expérience Professionnelle -->
+                    <div class="timeline-track">
+                        <h3 class="timeline-section-title" data-aos="fade-up">Expérience Professionnelle</h3>
+
+                        <div class="timeline-item" data-aos="fade-up">
+                            <div class="timeline-marker work-icon">
+                                <span class="material-symbols-rounded">work</span>
+                            </div>
+                            <div class="timeline-content-box">
+                                <h4>Stage Maintenance IT</h4>
+                                <p class="timeline-date">2024</p>
+                                <p class="timeline-location">Clinic Computer, Dschang</p>
+                                <p class="timeline-desc">Maintenance informatique et support client</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                            <div class="timeline-marker work-icon">
+                                <span class="material-symbols-rounded">work</span>
+                            </div>
+                            <div class="timeline-content-box">
+                                <h4>Stage Infographie</h4>
+                                <p class="timeline-date">2023</p>
+                                <p class="timeline-location">Bourse Le Pilote, Yaoundé</p>
+                                <p class="timeline-desc">Création de visuels et design graphique</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                            <div class="timeline-marker work-icon">
+                                <span class="material-symbols-rounded">work</span>
+                            </div>
+                            <div class="timeline-content-box">
+                                <h4>Stage Infographie</h4>
+                                <p class="timeline-date">2023</p>
+                                <p class="timeline-location">La Référence Print, Dschang</p>
+                                <p class="timeline-desc">Impression et supports print professionnels</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-          </div>
+        </section>
 
-          <!-- Cartes réseaux sociaux -->
-          
-          <div class="contact-socials" data-aos="fade-up">
-            <div class="social-card gmail">
-              <picture>
-                <source srcset="assets/logos/gmail.webp" type="image/webp">
-                <img src="assets/logos/gmail.jfif" alt="Gmail" loading="lazy" />
-              </picture>
-              <span class="social-title">Gmail</span>
-              <span class="social-message">Écrivez-nous via Gmail</span>
+        <!-- SECTION 7: FORMATIONS -->
+        <section id="formations" class="formations">
+            <div class="section-container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-label">APPRENTISSAGE & DÉVELOPPEMENT</span>
+                    <h2>Formations Professionnelles</h2>
+                    <p>Montez en compétences en infographie et maintenance informatique</p>
+                </div>
+
+                <div class="formations-grid">
+                    <!-- Formation Infographie Présentiel -->
+                    <div class="formation-card" data-aos="fade-up">
+                        <div class="formation-header">
+                            <div class="formation-icon design-icon">
+                                <span class="material-symbols-rounded">palette</span>
+                            </div>
+                            <h3>Infographie Présentiel</h3>
+                            <span class="formation-duration">8 semaines</span>
+                        </div>
+                        <div class="formation-body">
+                            <p class="formation-intro">Formation complète en design graphique avec pratique directe</p>
+                            <ul class="formation-topics">
+                                <li><span class="material-symbols-rounded">check</span> Maîtrise Adobe Photoshop & Illustrator</li>
+                                <li><span class="material-symbols-rounded">check</span> Création de logos professionnels</li>
+                                <li><span class="material-symbols-rounded">check</span> Design de flyers et supports print</li>
+                                <li><span class="material-symbols-rounded">check</span> Branding et identité visuelle</li>
+                                <li><span class="material-symbols-rounded">check</span> Théorie des couleurs & composition</li>
+                                <li><span class="material-symbols-rounded">check</span> Préparation fichiers impression</li>
+                            </ul>
+                            <div class="formation-footer">
+                                <p class="formation-price">À partir de <strong>180 000 FCFA</strong></p>
+                                <p class="formation-format">📍 Dschang, Yaoundé, Douala</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formation Infographie En Ligne -->
+                    <div class="formation-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="formation-header">
+                            <div class="formation-icon online-icon">
+                                <span class="material-symbols-rounded">video_library</span>
+                            </div>
+                            <h3>Infographie En Ligne</h3>
+                            <span class="formation-duration">12 semaines</span>
+                        </div>
+                        <div class="formation-body">
+                            <p class="formation-intro">Apprentissage flexible à votre rythme depuis n'importe où</p>
+                            <ul class="formation-topics">
+                                <li><span class="material-symbols-rounded">check</span> Vidéos tutoriels détaillées</li>
+                                <li><span class="material-symbols-rounded">check</span> Ressources et fichiers téléchargeables</li>
+                                <li><span class="material-symbols-rounded">check</span> Exercices pratiques progressifs</li>
+                                <li><span class="material-symbols-rounded">check</span> Feedback personnalisé par email</li>
+                                <li><span class="material-symbols-rounded">check</span> Accès illimité au contenu</li>
+                                <li><span class="material-symbols-rounded">check</span> Certificat de completion</li>
+                            </ul>
+                            <div class="formation-footer">
+                                <p class="formation-price">À partir de <strong>120 000 FCFA</strong></p>
+                                <p class="formation-format">💻 Accès 24/7 en ligne</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formation IT Maintenance Présentiel -->
+                    <div class="formation-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="formation-header">
+                            <div class="formation-icon tech-icon">
+                                <span class="material-symbols-rounded">settings</span>
+                            </div>
+                            <h3>Maintenance IT Présentiel</h3>
+                            <span class="formation-duration">6 semaines</span>
+                        </div>
+                        <div class="formation-body">
+                            <p class="formation-intro">Maîtrisez la maintenance informatique sur du matériel réel</p>
+                            <ul class="formation-topics">
+                                <li><span class="material-symbols-rounded">check</span> Diagnostic matériel & logiciel</li>
+                                <li><span class="material-symbols-rounded">check</span> Installation systèmes d'exploitation</li>
+                                <li><span class="material-symbols-rounded">check</span> Optimisation performances</li>
+                                <li><span class="material-symbols-rounded">check</span> Gestion réseau & connectivité</li>
+                                <li><span class="material-symbols-rounded">check</span> Sécurité informatique de base</li>
+                                <li><span class="material-symbols-rounded">check</span> Support utilisateur & troubleshooting</li>
+                            </ul>
+                            <div class="formation-footer">
+                                <p class="formation-price">À partir de <strong>150 000 FCFA</strong></p>
+                                <p class="formation-format">📍 Dschang, Douala</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formation IT En Ligne -->
+                    <div class="formation-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="formation-header">
+                            <div class="formation-icon hybrid-icon">
+                                <span class="material-symbols-rounded">cloud</span>
+                            </div>
+                            <h3>IT & Sécurité En Ligne</h3>
+                            <span class="formation-duration">10 semaines</span>
+                        </div>
+                        <div class="formation-body">
+                            <p class="formation-intro">Formation théorique en IT et sécurité informatique</p>
+                            <ul class="formation-topics">
+                                <li><span class="material-symbols-rounded">check</span> Fondamentaux informatique</li>
+                                <li><span class="material-symbols-rounded">check</span> Systèmes d'exploitation Windows & Linux</li>
+                                <li><span class="material-symbols-rounded">check</span> Réseau et protocoles Internet</li>
+                                <li><span class="material-symbols-rounded">check</span> Cybersécurité & protection données</li>
+                                <li><span class="material-symbols-rounded">check</span> Sauvegarde et récupération</li>
+                                <li><span class="material-symbols-rounded">check</span> Support client professionnel</li>
+                            </ul>
+                            <div class="formation-footer">
+                                <p class="formation-price">À partir de <strong>100 000 FCFA</strong></p>
+                                <p class="formation-format">💻 Accès 24/7 en ligne</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="formations-cta" data-aos="zoom-in" data-aos-delay="400">
+                    <h3>Intéressé par une formation ?</h3>
+                    <p>Contactez-moi pour plus de détails sur les prochaines sessions</p>
+                    <a href="https://wa.me/237677374175" class="btn btn-primary">
+                        <span class="material-symbols-rounded">chat</span>
+                        Demander des infos
+                    </a>
+                </div>
             </div>
-            <div class="social-card facebook">
-              <picture>
-                <source srcset="assets/logos/facb.webp" type="image/webp">
-                <img src="assets/logos/facb.jpg" alt="Facebook" loading="lazy" />
-              </picture>
-              <span class="social-title">Facebook</span>
-              <span class="social-message">Écrivez-nous via Facebook</span>
+        </section>
+
+        <!-- SECTION 8: TARIFS & PRICING -->
+        <section id="pricing" class="pricing">
+            <div class="section-container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-label">INVESTISSEMENT & VALEUR</span>
+                    <h2>Tarifs Professionnels</h2>
+                    <p>Pricing transparent et adapté à votre budget</p>
+                </div>
+
+                <div class="pricing-intro" data-aos="fade-up">
+                    <p>Tous les prix sont en <strong>FCFA</strong> et peuvent être ajustés selon la complexité de votre projet. Des offres d'équipe et forfaits annuels sont disponibles.</p>
+                </div>
+
+                <div class="pricing-grid">
+                    <!-- DESIGN GRAPHIQUE -->
+                    <div class="pricing-category" data-aos="fade-up">
+                        <div class="category-header">
+                            <h3><span class="material-symbols-rounded">palette</span> Design Graphique</h3>
+                            <p>Services de création visuelle</p>
+                        </div>
+                        <div class="pricing-items">
+                            <div class="pricing-item">
+                                <div class="pricing-item-header">
+                                    <h4>Logo Basique</h4>
+                                    <span class="price-badge">25 000 - 50 000 F</span>
+                                </div>
+                                <ul class="pricing-features">
+                                    <li><span class="material-symbols-rounded">check</span> 1 concept de logo</li>
+                                    <li><span class="material-symbols-rounded">check</span> 2 révisions</li>
+                                    <li><span class="material-symbols-rounded">check</span> Fichiers vectoriels</li>
+                                </ul>
+                            </div>
+
+                            <div class="pricing-item">
+                                <div class="pricing-item-header">
+                                    <h4>Logo Premium</h4>
+                                    <span class="price-badge">50 000 - 100 000 F</span>
+                                </div>
+                                <ul class="pricing-features">
+                                    <li><span class="material-symbols-rounded">check</span> 3 concepts différents</li>
+                                    <li><span class="material-symbols-rounded">check</span> 5 révisions incluses</li>
+                                    <li><span class="material-symbols-rounded">check</span> Tous formats + versions BN</li>
+                                </ul>
+                            </div>
+
+                            <div class="pricing-item featured">
+                                <div class="pricing-item-header">
+                                    <h4>Flyer / Affiche</h4>
+                                    <span class="price-badge">15 000 - 40 000 F</span>
+                                </div>
+                                <ul class="pricing-features">
+                                    <li><span class="material-symbols-rounded">check</span> Design personnalisé</li>
+                                    <li><span class="material-symbols-rounded">check</span> 3 révisions</li>
+                                    <li><span class="material-symbols-rounded">check</span> Prêt pour impression</li>
+                                </ul>
+                            </div>
+
+                            <div class="pricing-item">
+                                <div class="pricing-item-header">
+                                    <h4>Branding Complet</h4>
+                                    <span class="price-badge">150 000 - 300 000 F</span>
+                                </div>
+                                <ul class="pricing-features">
+                                    <li><span class="material-symbols-rounded">check</span> Logo + guidelines</li>
+                                    <li><span class="material-symbols-rounded">check</span> Palette couleurs</li>
+                                    <li><span class="material-symbols-rounded">check</span> Supports variés</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- MAINTENANCE IT -->
+                    <div class="pricing-category" data-aos="fade-up" data-aos-delay="100">
+                        <div class="category-header">
+                            <h3><span class="material-symbols-rounded">settings</span> Maintenance Informatique</h3>
+                            <p>Support technique et dépannage</p>
+                        </div>
+                        <div class="pricing-items">
+                            <div class="pricing-item">
+                                <div class="pricing-item-header">
+                                    <h4>Dépannage Unitaire</h4>
+                                    <span class="price-badge">8 000 - 15 000 F</span>
+                                </div>
+                                <ul class="pricing-features">
+                                    <li><span class="material-symbols-rounded">check</span> Diagnostic gratuit</li>
+                                    <li><span class="material-symbols-rounded">check</span> Réparation simple</li>
+                                    <li><span class="material-symbols-rounded">check</span> Pièces non incluses</li>
+                                </ul>
+                            </div>
+
+                            <div class="pricing-item">
+                                <div class="pricing-item-header">
+                                    <h4>Support Horaire</h4>
+                                    <span class="price-badge">5 000 F/heure</span>
+                                </div>
+                                <ul class="pricing-features">
+                                    <li><span class="material-symbols-rounded">check</span> Support flexible</li>
+                                    <li><span class="material-symbols-rounded">check</span> À domicile ou bureau</li>
+                                    <li><span class="material-symbols-rounded">check</span> Forfait 10h = 40 000 F</li>
+                                </ul>
+                            </div>
+
+                            <div class="pricing-item featured">
+                                <div class="pricing-item-header">
+                                    <h4>Maintenance Mensuelle</h4>
+                                    <span class="price-badge">25 000 - 50 000 F</span>
+                                </div>
+                                <ul class="pricing-features">
+                                    <li><span class="material-symbols-rounded">check</span> Visite mensuelle</li>
+                                    <li><span class="material-symbols-rounded">check</span> Support prioritaire</li>
+                                    <li><span class="material-symbols-rounded">check</span> Optimisation système</li>
+                                </ul>
+                            </div>
+
+                            <div class="pricing-item">
+                                <div class="pricing-item-header">
+                                    <h4>Support Réseau</h4>
+                                    <span class="price-badge">50 000 - 100 000 F</span>
+                                </div>
+                                <ul class="pricing-features">
+                                    <li><span class="material-symbols-rounded">check</span> Configuration réseau</li>
+                                    <li><span class="material-symbols-rounded">check</span> Sécurité & firewall</li>
+                                    <li><span class="material-symbols-rounded">check</span> Formation utilisateurs</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FORMATIONS -->
+                    <div class="pricing-category" data-aos="fade-up" data-aos-delay="200">
+                        <div class="category-header">
+                            <h3><span class="material-symbols-rounded">school</span> Formation & Coaching</h3>
+                            <p>Apprentissage et développement compétences</p>
+                        </div>
+                        <div class="pricing-items">
+                            <div class="pricing-item">
+                                <div class="pricing-item-header">
+                                    <h4>Formation Présentiel</h4>
+                                    <span class="price-badge">150 000 - 180 000 F</span>
+                                </div>
+                                <ul class="pricing-features">
+                                    <li><span class="material-symbols-rounded">check</span> 6-8 semaines</li>
+                                    <li><span class="material-symbols-rounded">check</span> Pratique sur matériel</li>
+                                    <li><span class="material-symbols-rounded">check</span> Certification finale</li>
+                                </ul>
+                            </div>
+
+                            <div class="pricing-item featured">
+                                <div class="pricing-item-header">
+                                    <h4>Formation En Ligne</h4>
+                                    <span class="price-badge">100 000 - 120 000 F</span>
+                                </div>
+                                <ul class="pricing-features">
+                                    <li><span class="material-symbols-rounded">check</span> 10-12 semaines</li>
+                                    <li><span class="material-symbols-rounded">check</span> Accès 24/7</li>
+                                    <li><span class="material-symbols-rounded">check</span> Support illimité</li>
+                                </ul>
+                            </div>
+
+                            <div class="pricing-item">
+                                <div class="pricing-item-header">
+                                    <h4>Coaching 1-on-1</h4>
+                                    <span class="price-badge">10 000 F/heure</span>
+                                </div>
+                                <ul class="pricing-features">
+                                    <li><span class="material-symbols-rounded">check</span> Sessions personnalisées</li>
+                                    <li><span class="material-symbols-rounded">check</span> Progression garantie</li>
+                                    <li><span class="material-symbols-rounded">check</span> Forfait 5h = 45 000 F</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pricing-note" data-aos="fade-up">
+                    <div class="note-icon">
+                        <span class="material-symbols-rounded">info</span>
+                    </div>
+                    <div class="note-content">
+                        <h4>Offres Spéciales</h4>
+                        <ul>
+                            <li>✨ Réduction de 15% pour les forfaits annuels</li>
+                            <li>✨ Devis gratuit pour projets complexes</li>
+                            <li>✨ Rabais entreprise à partir de 3 services</li>
+                            <li>✨ Paiement échelonné possible (20% d'acompte)</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
-            <div class="social-card instagram">
-              <picture>
-                <source srcset="assets/logos/inst.webp" type="image/webp">
-                <img src="assets/logos/inst.jpg" alt="Instagram" loading="lazy" />
-              </picture>
-              <span class="social-title">Instagram</span>
-              <span class="social-message">Écrivez-nous via Instagram</span>
+        </section>
+
+        <!-- SECTION 9: FAQ -->
+        <section id="faq" class="faq">
+            <div class="section-container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-label">QUESTIONS FRÉQUENTES</span>
+                    <h2>FAQ - Réponses à vos questions</h2>
+                    <p>Trouvez les réponses aux questions les plus posées</p>
+                </div>
+
+                <div class="faq-container">
+                    <div class="faq-item" data-aos="fade-up">
+                        <button class="faq-question" aria-expanded="false">
+                            <span class="faq-title">Quel est le délai de livraison d'un logo ?</span>
+                            <span class="material-symbols-rounded faq-icon">add</span>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>Généralement, un logo basique est livré en 5-7 jours. Pour un logo premium avec plusieurs concepts, comptez 10-14 jours. Des délais accélérés sont possibles sur demande (coût supplémentaire).</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-aos="fade-up" data-aos-delay="50">
+                        <button class="faq-question" aria-expanded="false">
+                            <span class="faq-title">Proposez-vous des révisions illimitées ?</span>
+                            <span class="material-symbols-rounded faq-icon">add</span>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>Non, les révisions sont incluses selon le forfait choisi (2 à 5 révisions généralement). Au-delà, chaque révision supplémentaire coûte 5 000 F. Pour les contrats annuels, les révisions illimitées sont comprises.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                        <button class="faq-question" aria-expanded="false">
+                            <span class="faq-title">Utilisez-vous les logiciels Adobe originaux ?</span>
+                            <span class="material-symbols-rounded faq-icon">add</span>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>Oui, j'utilise exclusivement Adobe Creative Suite (Photoshop, Illustrator, InDesign) sous licence officielle. Cela garantit la qualité et la compatibilité de tous vos fichiers.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-aos="fade-up" data-aos-delay="150">
+                        <button class="faq-question" aria-expanded="false">
+                            <span class="faq-title">Comment se déroule une intervention de maintenance ?</span>
+                            <span class="material-symbols-rounded faq-icon">add</span>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>Le processus est simple : 1) Diagnostic gratuit du problème, 2) Explication du problème et de la solution, 3) Réparation si accord, 4) Test et validation. Chaque intervention dure généralement 1-3 heures selon la complexité.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                        <button class="faq-question" aria-expanded="false">
+                            <span class="faq-title">Quels modes de paiement acceptez-vous ?</span>
+                            <span class="material-symbols-rounded faq-icon">add</span>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>J'accepte : Orange Money, MTN Money, Airtel Money, virement bancaire et espèces (Douala, Yaoundé, Dschang). Pour les formations, un acompte de 20% est demandé pour réserver la place, le solde avant la formation.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-aos="fade-up" data-aos-delay="250">
+                        <button class="faq-question" aria-expanded="false">
+                            <span class="faq-title">Livrez-vous les fichiers en quels formats ?</span>
+                            <span class="material-symbols-rounded faq-icon">add</span>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>Pour le design graphique : AI (source), PDF, PNG, JPEG, SVG. Pour l'impression : fichiers CMJN haute résolution (300 DPI) aux normes d'imprimerie. Tous les fichiers vous appartiennent et sont livrés compressés.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                        <button class="faq-question" aria-expanded="false">
+                            <span class="faq-title">Puis-je suivre une formation si je n'ai aucune expérience ?</span>
+                            <span class="material-symbols-rounded faq-icon">add</span>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>Absolument ! Les formations commencent depuis les bases. Aucune expérience préalable n'est nécessaire. Je m'adapte au rythme de chacun avec des exercices progressifs. À la fin, vous aurez toutes les compétences pour travailler en freelance.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-aos="fade-up" data-aos-delay="350">
+                        <button class="faq-question" aria-expanded="false">
+                            <span class="faq-title">Proposez-vous un service de maintenance préventive ?</span>
+                            <span class="material-symbols-rounded faq-icon">add</span>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>Oui ! Le forfait "Maintenance Mensuelle" inclut une visite régulière pour : nettoyage système, mises à jour, sauvegarde données et vérification sécurité. Cela prévient 90% des problèmes informatiques.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                        <button class="faq-question" aria-expanded="false">
+                            <span class="faq-title">Puis-je vous contacter en anglais ?</span>
+                            <span class="material-symbols-rounded faq-icon">add</span>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>Oui, je parle français et anglais. N'hésitez pas à me contacter dans la langue de votre choix. Les réunions et formations peuvent aussi se faire en anglais selon vos besoins.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-aos="fade-up" data-aos-delay="450">
+                        <button class="faq-question" aria-expanded="false">
+                            <span class="faq-title">Garantissez-vous la satisfaction client ?</span>
+                            <span class="material-symbols-rounded faq-icon">add</span>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>Oui, 100% satisfaction garantie. Si vous n'êtes pas satisfait après les révisions incluses, je continuerai jusqu'à votre satisfaction (dans le cadre du forfait initial). La satisfaction client est ma priorité absolue.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
-          </div>
+        </section>
 
-          <!-- Colonne messages clients -->
-          
-          <div class="client-messages" data-aos="fade-up">
-            <div class="messages-track">
-              <div class="client-message">Super service, très réactif !</div>
-              <div class="client-message">Design moderne et professionnel.</div>
-              <div class="client-message">Je recommande Staline Design !</div>
-              <div class="client-message">Merci pour votre écoute et créativité.</div>
-              <div class="client-message">Livraison rapide et conforme à mes attentes.</div>
-              <div class="client-message">Très satisfait du logo, il correspond parfaitement à mon entreprise.</div>
-              <div class="client-message">Staline a su comprendre mes besoins et proposer des solutions adaptées.</div>
-              <div class="client-message">Le flyer réalisé a eu beaucoup de succès auprès de mes clients.</div>
-              <div class="client-message">Service client au top, disponible et à l’écoute.</div>
-              <div class="client-message">Maintenance informatique efficace, mon ordinateur fonctionne comme neuf.</div>
-              <div class="client-message">Travail sérieux et respect des délais, je referai appel à elle.</div>
-              <div class="client-message">Créativité et professionnalisme, je suis ravi du résultat.</div>
-              <div class="client-message">Un peu de retard sur la livraison, mais le résultat en valait la peine.</div>
-              <div class="client-message">Le design proposé était original et a vraiment mis en valeur mon projet.</div>
-              <div class="client-message">Merci pour votre patience et vos conseils tout au long du projet.</div>
-              <div class="client-message">Réponse rapide à mes questions, très rassurant.</div>
-              <div class="client-message">Le support technique m’a bien aidé à résoudre mes soucis informatiques.</div>
-              <div class="client-message">J’aurais aimé plus d’options pour le choix des couleurs, mais le rendu est très pro.</div>
-              <div class="client-message">Staline a su transformer mes idées en une identité visuelle forte.</div>
-              <div class="client-message">Impression de qualité, mes supports sont vraiment professionnels.</div>
-              <div class="client-message">Un petit souci de communication au début, mais tout s’est bien arrangé.</div>
-              <div class="client-message">Je suis très content du suivi et de l’accompagnement tout au long du projet.</div>
+        <!-- SECTION 10: BLOG -->
+        <section id="blog" class="blog">
+            <div class="section-container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-label">SAVOIR & CONSEILS</span>
+                    <h2>Articles & Blog</h2>
+                    <p>Conseils pro, tendances et guides pratiques</p>
+                </div>
+
+                <div class="blog-grid">
+                    <!-- Article 1 -->
+                    <article class="blog-card" data-aos="fade-up" data-category="design">
+                        <div class="blog-image">
+                            <div class="blog-image-placeholder">
+                                <span class="material-symbols-rounded">image</span>
+                            </div>
+                            <span class="blog-category-tag">Design Graphique</span>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-date">20 Décembre 2025</span>
+                                <span class="blog-readtime">8 min de lecture</span>
+                            </div>
+                            <h3 class="blog-title">10 Erreurs Courantes en Design Graphique à Éviter Absolument</h3>
+                            <p class="blog-excerpt">Le design graphique est un art, mais c'est aussi une science. Découvrez les 10 erreurs les plus fréquentes que font les débutants et comment les éviter pour créer des visuels professionnels...</p>
+                            <div class="blog-footer">
+                                <a href="#" class="blog-read-more">Lire l'article <span class="material-symbols-rounded">arrow_forward</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 2 -->
+                    <article class="blog-card" data-aos="fade-up" data-aos-delay="100" data-category="design">
+                        <div class="blog-image">
+                            <div class="blog-image-placeholder">
+                                <span class="material-symbols-rounded">palette</span>
+                            </div>
+                            <span class="blog-category-tag">Design Graphique</span>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-date">15 Décembre 2025</span>
+                                <span class="blog-readtime">10 min de lecture</span>
+                            </div>
+                            <h3 class="blog-title">Comment Créer un Logo Professionnel qui Vend : Guide Complet 2025</h3>
+                            <p class="blog-excerpt">Un logo n'est pas juste une image, c'est l'identité de votre entreprise. Apprenez les principes fondamentaux de la création de logos qui captivent, marquent les esprits et génèrent des ventes...</p>
+                            <div class="blog-footer">
+                                <a href="#" class="blog-read-more">Lire l'article <span class="material-symbols-rounded">arrow_forward</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 3 -->
+                    <article class="blog-card" data-aos="fade-up" data-aos-delay="200" data-category="it">
+                        <div class="blog-image">
+                            <div class="blog-image-placeholder">
+                                <span class="material-symbols-rounded">security</span>
+                            </div>
+                            <span class="blog-category-tag">Informatique</span>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-date">10 Décembre 2025</span>
+                                <span class="blog-readtime">12 min de lecture</span>
+                            </div>
+                            <h3 class="blog-title">Sécurité Informatique pour PME : Guide Complet de Protection des Données</h3>
+                            <p class="blog-excerpt">Les PME camerounaises sont de plus en plus ciblées par les cybercriminels. Découvrez les pratiques essentielles pour sécuriser vos données, vos clients et votre réputation en ligne avec des solutions accessibles...</p>
+                            <div class="blog-footer">
+                                <a href="#" class="blog-read-more">Lire l'article <span class="material-symbols-rounded">arrow_forward</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 4 -->
+                    <article class="blog-card" data-aos="fade-up" data-aos-delay="300" data-category="it">
+                        <div class="blog-image">
+                            <div class="blog-image-placeholder">
+                                <span class="material-symbols-rounded">build</span>
+                            </div>
+                            <span class="blog-category-tag">Informatique</span>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-date">5 Décembre 2025</span>
+                                <span class="blog-readtime">9 min de lecture</span>
+                            </div>
+                            <h3 class="blog-title">Maintenance Informatique : Pourquoi c'est Essentiel pour Votre Productivité</h3>
+                            <p class="blog-excerpt">Un ordinateur qui fonctionne mal c'est du temps perdu et de l'argent gaspillé. Découvrez pourquoi la maintenance préventive est l'investissement le plus rentable pour votre entreprise ou votre cabinet...</p>
+                            <div class="blog-footer">
+                                <a href="#" class="blog-read-more">Lire l'article <span class="material-symbols-rounded">arrow_forward</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 5 -->
+                    <article class="blog-card" data-aos="fade-up" data-aos-delay="400" data-category="design">
+                        <div class="blog-image">
+                            <div class="blog-image-placeholder">
+                                <span class="material-symbols-rounded">trending_up</span>
+                            </div>
+                            <span class="blog-category-tag">Design Graphique</span>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-date">28 Novembre 2025</span>
+                                <span class="blog-readtime">11 min de lecture</span>
+                            </div>
+                            <h3 class="blog-title">Tendances Design Graphique 2025 : Ce qu'il Faut Savoir au Cameroun</h3>
+                            <p class="blog-excerpt">Le design évolue rapidement. Les gradients en passé, les couleurs passent-partout aussi. Découvrez les vraies tendances 2025 en design graphique et comment les appliquer pour que vos créations soient toujours modernes...</p>
+                            <div class="blog-footer">
+                                <a href="#" class="blog-read-more">Lire l'article <span class="material-symbols-rounded">arrow_forward</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 6 -->
+                    <article class="blog-card" data-aos="fade-up" data-aos-delay="500" data-category="it">
+                        <div class="blog-image">
+                            <div class="blog-image-placeholder">
+                                <span class="material-symbols-rounded">computer</span>
+                            </div>
+                            <span class="blog-category-tag">Informatique</span>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-date">20 Novembre 2025</span>
+                                <span class="blog-readtime">7 min de lecture</span>
+                            </div>
+                            <h3 class="blog-title">Sauvegardes et Récupération de Données : Comment Protéger Votre Capital Numérique</h3>
+                            <p class="blog-excerpt">Vous avez une sauvegarde ? Sérieusement ? La majorité des gens répondent non. Découvrez comment mettre en place une stratégie de sauvegarde efficace et récupérer vos données en cas de sinistre informatique...</p>
+                            <div class="blog-footer">
+                                <a href="#" class="blog-read-more">Lire l'article <span class="material-symbols-rounded">arrow_forward</span></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="blog-cta" data-aos="zoom-in">
+                    <h3>Abonnez-vous à la newsletter</h3>
+                    <p>Recevez les derniers articles et conseils pro dans votre boîte mail</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Votre email" required>
+                        <button type="submit" class="btn btn-primary">S'abonner</button>
+                    </form>
+                </div>
             </div>
-          </div>
-        </div>
-      </section>
+        </section>
 
+        <!-- SECTION 7: CTA PRINCIPAL -->
+        <section class="cta-main">
+            <div class="section-container">
+                <div class="cta-content" data-aos="zoom-in">
+                    <h2>Prêt à démarrer votre projet ?</h2>
+                    <p>Design graphique professionnel ou maintenance informatique fiable – je suis là pour vous !</p>
+            <div class="cta-buttons">
+                        <a href="https://wa.me/237677374175" class="btn btn-primary">
+                            <span class="material-symbols-rounded">chat</span>
+                            Démarrer maintenant
+                        </a>
+                        <a href="mentions-legales.html" class="btn btn-secondary">Mentions légales</a>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-      <!-- Footer simple -->
-      <footer class="footer-simple" data-aos="fade-up">
-        <div class="footer-content">
-          <span id="footer-copy" class="footer-copy">© 2025 Staline-Design</span>
-          <span id="footer-author" class="footer-author">Réalisé par MBOSSO JEAN DOVAL</span>
-          <a href="mentions-legales.html" class="footer-link" style="color:#fff;text-decoration:underline;font-size:0.95em;">Mentions légales</a>
-          <div id="footer-popup" class="footer-popup">
-            <button id="footer-popup-close" class="footer-popup-close" aria-label="Fermer">&times;</button>
-            <span class="footer-popup-title">Un projet digital en tête ?</span>
-              <span class="footer-popup-desc">
-              Tu as une idée, une envie ou juste une question sur ton futur site ou appli ?<br>
-              <b>Écris-moi sur WhatsApp, je t’écoute et t’aide à concrétiser ton projet, étape par étape.</b><br>
-              Un échange suffit pour avancer, je suis là pour toi !
-            </span>
-            <form id="footer-whatsapp-form" class="footer-whatsapp-form">
-              <textarea id="footer-whatsapp-input" class="footer-whatsapp-input" placeholder="Ton message..." required></textarea>
-              <button type="submit" class="footer-whatsapp-btn">Envoyer sur WhatsApp</button>
-            </form>
-          </div>
-        </div>
-      </footer>
+        <!-- SECTION CONTACT -->
+        <section id="contact" class="contact">
+            <div class="section-container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-label">CONTACTEZ-MOI</span>
+                    <h2>Discutons de votre projet</h2>
+                    <p>Plusieurs moyens pour vous mettre en contact</p>
+                </div>
 
+                <div class="contact-grid">
+                    <!-- WhatsApp -->
+                    <div class="contact-option" data-aos="fade-up">
+                        <div class="contact-icon whatsapp-color">
+                            <span class="material-symbols-rounded">chat</span>
+                        </div>
+                        <h3>WhatsApp</h3>
+                        <p>Messagerie instantanée</p>
+                        <a href="https://wa.me/237677374175" class="contact-link">
+                            Écrire sur WhatsApp
+                            <span class="material-symbols-rounded">arrow_outward</span>
+                        </a>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="contact-option" data-aos="fade-up" data-aos-delay="100">
+                        <div class="contact-icon email-color">
+                            <span class="material-symbols-rounded">mail</span>
+                        </div>
+                        <h3>Email</h3>
+                        <p>Communication formelle</p>
+                        <a href="mailto:nanfackstaline4@gmail.com" class="contact-link">
+                            Envoyer un email
+                            <span class="material-symbols-rounded">arrow_outward</span>
+                        </a>
+                    </div>
+
+                    <!-- Instagram -->
+                    <div class="contact-option" data-aos="fade-up" data-aos-delay="200">
+                        <div class="contact-icon instagram-color">
+                            <span class="material-symbols-rounded">image</span>
+                        </div>
+                        <h3>Instagram</h3>
+                        <p>Voir mes créations</p>
+                        <a href="https://instagram.com/@nanfackstaline" class="contact-link">
+                            Suivre sur Instagram
+                            <span class="material-symbols-rounded">arrow_outward</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper" data-aos="fade-up" data-aos-delay="300">
+                    <h3>Envoyer un message</h3>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Votre email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Votre message..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </section>
     </main>
-    <!-- Lien vers les scripts  -->
-    <script src="js/scripts.js"></script>
-    <script src="js/responsive.js"></script>
 
-    <!-- Pour les annimations de scroll -->
+    <!-- FOOTER PRO & COMPLET -->
+    <footer class="footer">
+        <!-- Footer Principal -->
+        <div class="footer-main">
+            <div class="section-container">
+                <div class="footer-grid">
+                    <!-- Brand & Description -->
+                    <div class="footer-block footer-brand-block">
+                        <div class="footer-logo-box">
+                            <picture>
+                                <source srcset="assets/logos/LOGO-STALINE4.webp" type="image/webp">
+                                <img src="assets/logos/LOGO-STALINE4.png" alt="Logo Staline Design" class="footer-logo">
+                            </picture>
+                        </div>
+                        <h3 class="footer-brand-title">Staline Design</h3>
+                        <p class="footer-brand-desc">Graphiste créative & Technicienne informatique au Cameroun. Des solutions créatives et techniques qui font la différence.</p>
+                        <div class="footer-rating">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="rating-text">Excellent (250+ clients)</span>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="footer-block">
+                        <h4 class="footer-title">Navigation Rapide</h4>
+                        <ul class="footer-list">
+                            <li><a href="#home" class="footer-link">Accueil</a></li>
+                            <li><a href="#about" class="footer-link">À Propos</a></li>
+                            <li><a href="#services" class="footer-link">Services</a></li>
+                            <li><a href="#portfolio" class="footer-link">Portfolio</a></li>
+                            <li><a href="#skills" class="footer-link">Compétences</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Services -->
+                    <div class="footer-block">
+                        <h4 class="footer-title">Nos Services</h4>
+                        <ul class="footer-list">
+                            <li><a href="#services" class="footer-link">Design Graphique</a></li>
+                            <li><a href="#services" class="footer-link">Branding & Identité</a></li>
+                            <li><a href="#services" class="footer-link">Maintenance IT</a></li>
+                            <li><a href="#services" class="footer-link">Support Technique</a></li>
+                            <li><a href="#services" class="footer-link">Impression Pro</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact Directe -->
+                    <div class="footer-block footer-contact-block">
+                        <h4 class="footer-title">Parlons de votre projet</h4>
+                        <a href="https://wa.me/237677374175" class="btn-footer-whatsapp">
+                            <span class="material-symbols-rounded">chat_bubble</span>
+                            <div>
+                                <div class="whatsapp-label">WhatsApp</div>
+                                <div class="whatsapp-number">+237 677 37 41 75</div>
+                            </div>
+                        </a>
+                        <div class="contact-alternatives">
+                            <a href="mailto:nanfackstaline4@gmail.com" class="contact-alt" title="Email">
+                                <span class="material-symbols-rounded">mail</span>
+                                <span>Email</span>
+                            </a>
+                            <a href="https://instagram.com/@nanfackstaline" class="contact-alt" title="Instagram">
+                                <span class="material-symbols-rounded">image</span>
+                                <span>Instagram</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="footer-divider"></div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="section-container">
+                <div class="footer-bottom-content">
+                    <div class="footer-copyright">
+                        <p>&copy; <span id="year">2025</span> <strong>Staline Design</strong> - Tous droits réservés.</p>
+                        <p class="dev-credit">Développé par <a href="https://wa.me/237620919504" class="dev-link">MBOSSO Jean Doval</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Back to Top -->
+        <button class="back-to-top" aria-label="Retour au haut" title="Retour au haut">
+            <span class="material-symbols-rounded">expand_less</span>
+        </button>
+    </footer>
+
+    <!-- Scripts -->
     <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/scripts.js" defer></script>
+    <script src="js/social-share.js" defer></script>
+    <script src="js/new-sections.js" defer></script>
+
+    <!-- Dynamic Year & Back to Top -->
     <script>
-      AOS.init({
-        duration: 900, // durée de l'animation en ms
-        once: true     // n'anime qu'une fois
-      });
+        // ========================================================================
+        // 1. MET À JOUR L'ANNÉE AUTOMATIQUEMENT
+        // ========================================================================
+        document.addEventListener('DOMContentLoaded', () => {
+            const yearElement = document.getElementById('year');
+            if (yearElement) {
+                yearElement.textContent = new Date().getFullYear();
+            }
+
+            // ====================================================================
+            // 2. BACK TO TOP FUNCTIONALITY
+            // ====================================================================
+            const backToTopBtn = document.querySelector('.back-to-top');
+            if (!backToTopBtn) return;
+
+            // Afficher/Masquer le bouton au scroll
+            window.addEventListener('scroll', () => {
+                if (window.pageYOffset > 300) {
+                    backToTopBtn.classList.add('visible');
+                } else {
+                    backToTopBtn.classList.remove('visible');
+                }
+            }, { passive: true });
+
+            // Retour en haut au clic
+            backToTopBtn.addEventListener('click', () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
     </script>
 </body>
 </html>
