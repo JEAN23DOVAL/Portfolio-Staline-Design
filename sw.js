@@ -93,6 +93,11 @@ self.addEventListener('fetch', (event) => {
     const { request } = event;
     const url = new URL(request.url);
 
+    // Ne pas intercepter le manifest (évite des problèmes de connexion/encodage)
+    if (url.pathname === '/manifest.json' || url.pathname === '/manifest.webmanifest') {
+        return; // laisser le navigateur récupérer le manifest directement
+    }
+
     // Ignorer les requêtes non-GET
     if (request.method !== 'GET') {
         return;
