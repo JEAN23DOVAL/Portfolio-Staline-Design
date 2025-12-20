@@ -18,11 +18,12 @@ const STATIC_ASSETS = [
     '/css/variables.css',
 ];
 
-// Fonts à mettre en cache
+// Fonts - list of external font URLs (do NOT pre-cache during install)
 const FONT_URLS = [
     'https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Syne:wght@700;800&family=Inter:wght@400;600;700&display=swap',
     'https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&display=swap',
 ];
+const FONTS_CACHE = 'staline-fonts-v1';
 
 // ============================================================================
 // 1. INSTALLATION - Pré-cacher les assets critiques
@@ -32,26 +33,18 @@ self.addEventListener('install', (event) => {
     console.log('🔧 Service Worker : Installation en cours...');
     
     event.waitUntil(
-        Promise.all([
-            // Cache static assets
-            caches.open(STATIC_CACHE).then((cache) => {
+        caches.open(STATIC_CACHE)
+            .then((cache) => {
                 console.log('📦 Mise en cache des assets statiques');
                 return cache.addAll(STATIC_ASSETS);
-            }),
-            
-            // Cache fonts
-            caches.open(FONT_URLS[0]).then((cache) => {
-                console.log('🔤 Mise en cache des fonts');
-                return cache.addAll(FONT_URLS);
-            }),
-        ])
-        .then(() => {
-            console.log('✅ Service Worker installé avec succès');
-            return self.skipWaiting();
-        })
-        .catch((error) => {
-            console.error('❌ Erreur lors de l\'installation :', error);
-        })
+            })
+            .then(() => {
+                console.log('✅ Service Worker installé (assets statiques)');
+                return self.skipWaiting();
+            })
+            .catch((error) => {
+                console.error("❌ Erreur lors de l'installation (assets):", error);
+            })
     );
 });
 
@@ -70,7 +63,7 @@ self.addEventListener('activate', (event) => {
                         cacheName !== STATIC_CACHE &&
                         cacheName !== DYNAMIC_CACHE &&
                         cacheName !== IMAGE_CACHE &&
-                        !FONT_URLS.includes(cacheName)
+                        cacheName !== FONTS_CACHE
                     ) {
                         console.log(`🗑️ Suppression du cache obsolète : ${cacheName}`);
                         return caches.delete(cacheName);
