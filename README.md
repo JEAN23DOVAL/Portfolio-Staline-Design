@@ -12,6 +12,8 @@ Bienvenue sur le portfolio de Staline Design, graphiste créative et technicienn
 - Gmail : nanfackstaline4@gmail.com
 - Facebook : [Lien Facebook](https://facebook.com/TON_PAGE_ICI)
 - Instagram : [Lien Instagram](https://instagram.com/@nanfackstaline)
+- Suite Office : Microsoft Excel, Word, PowerPoint, Publisher — Formations & services disponibles
+- Bouton WhatsApp flottant ajouté sur le site pour contact rapide.
 
 ## � Contact du Developpeur Mbosso Jean Doval
 

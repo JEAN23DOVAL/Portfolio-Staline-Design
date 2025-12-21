@@ -164,7 +164,7 @@
 
 .formations-cta {
     text-align: center;
-    padding: var(--spacing-xl);
+    padding: var(--spacing-sm);
     background: linear-gradient(135deg, rgba(124, 58, 237, 0.1) 0%, rgba(6, 182, 212, 0.1) 100%);
     border-radius: var(--radius-lg);
     margin-top: var(--spacing-2xl);
@@ -294,7 +294,7 @@
 .pricing-item h4 {
     margin: 0;
     color: var(--color-white);
-    font-size: var(--font-size-base);
+    font-size: var(--font-size-xs);
 }
 
 .price-badge {
@@ -302,7 +302,7 @@
     color: var(--color-design-light);
     padding: 4px 10px;
     border-radius: 6px;
-    font-size: var(--font-size-xs);
+    font-size: 0.6rem;
     font-weight: 600;
     white-space: nowrap;
 }
